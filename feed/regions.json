@@ -1,0 +1,502 @@
+[
+  {
+    "code": "AP",
+    "name": "Andhra Pradesh|आंध्र प्रदेश",
+    "board": "https://psc.ap.gov.in/",
+    "pages": [
+      "https://tirupati.ap.gov.in/notice_category/recruitment/",
+      "https://visakhapatnam.nic.in/notice_category/recruitment/",
+      "https://kurnool.nic.in/notice_category/recruitment/",
+      "https://chittoor.nic.in/notice_category/recruitment/",
+      "https://eastgodavari.nic.in/notice_category/recruitment/",
+      "https://kadapa.nic.in/notice_category/recruitment/",
+      "https://prakasam.nic.in/notice_category/recruitment/",
+      "https://vizianagaram.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "AR",
+    "name": "Arunachal Pradesh|अरुणाचल प्रदेश",
+    "board": "https://appsc.gov.in/Index/sub_page/doc2195/Advertisements",
+    "pages": [
+      "https://itanagar.nic.in/notice_category/recruitment/",
+      "https://papumpare.nic.in/notice_category/recruitment/",
+      "https://appsc.gov.in/Index/sub_page/doc2195/Advertisements"
+    ]
+  },
+  {
+    "code": "AS",
+    "name": "Assam|असम",
+    "board": "https://apsc.nic.in/",
+    "pages": [
+      "https://apsc.nic.in/advt_2026.php"
+    ]
+  },
+  {
+    "code": "BR",
+    "name": "Bihar|बिहार",
+    "board": "https://bpsc.bihar.gov.in/",
+    "pages": [
+      "https://patna.nic.in/notice_category/recruitment/",
+      "https://gaya.nic.in/notice_category/recruitment/",
+      "https://muzaffarpur.nic.in/notice_category/recruitment/",
+      "https://bhagalpur.nic.in/notice_category/recruitment/",
+      "https://darbhanga.nic.in/notice_category/recruitment/",
+      "https://rohtas.nic.in/notice_category/recruitment/",
+      "https://buxar.nic.in/notice_category/recruitment/",
+      "https://begusarai.nic.in/notice_category/recruitment/",
+      "https://araria.nic.in/notice_category/recruitment/",
+      "https://siwan.nic.in/notice_category/recruitment/",
+      "https://saharsa.nic.in/notice_category/recruitment/",
+      "https://sitamarhi.nic.in/notice_category/recruitment/",
+      "https://madhubani.nic.in/notice_category/recruitment/",
+      "https://katihar.nic.in/notice_category/recruitment/",
+      "https://khagaria.nic.in/notice_category/recruitment/",
+      "https://samastipur.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "CG",
+    "name": "Chhattisgarh|छत्तीसगढ़",
+    "board": "https://psc.cg.gov.in/Notifications.php",
+    "pages": [
+      "https://bilaspur.gov.in/en/notice_category/recruitment/",
+      "https://bastar.gov.in/en/notice_category/recruitment/",
+      "https://raipur.gov.in/en/notice_category/recruitment/",
+      "https://korba.gov.in/en/notice_category/recruitment/",
+      "https://raigarh.gov.in/en/notice_category/recruitment/",
+      "https://kanker.gov.in/en/notice_category/recruitment/",
+      "https://kondagaon.gov.in/en/notice_category/recruitment/",
+      "https://dhamtari.gov.in/en/notice_category/recruitment/",
+      "https://mahasamund.gov.in/en/notice_category/recruitment/",
+      "https://surguja.gov.in/en/notice_category/recruitment/",
+      "https://sukma.gov.in/en/notice_category/recruitment/",
+      "https://bijapur.gov.in/en/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "GA",
+    "name": "Goa|गोवा",
+    "board": "https://gpsc.goa.gov.in/advertisements/",
+    "pages": [
+      "https://southgoa.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "GJ",
+    "name": "Gujarat|गुजरात",
+    "board": "https://gpsc.gujarat.gov.in/",
+    "pages": [
+      "https://ahmedabad.nic.in/notice_category/recruitment/",
+      "https://surat.nic.in/notice_category/recruitment/",
+      "https://rajkot.nic.in/notice_category/recruitment/",
+      "https://kachchh.nic.in/notice_category/recruitment/",
+      "https://anand.nic.in/notice_category/recruitment/",
+      "https://navsari.nic.in/notice_category/recruitment/",
+      "https://bharuch.nic.in/notice_category/recruitment/",
+      "https://junagadh.nic.in/notice_category/recruitment/",
+      "https://valsad.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "HR",
+    "name": "Haryana|हरियाणा",
+    "board": "https://hpsc.gov.in/en-us/",
+    "pages": [
+      "https://hisar.nic.in/notice_category/recruitment/",
+      "https://faridabad.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "HP",
+    "name": "Himachal Pradesh|हिमाचल प्रदेश",
+    "board": "https://hpshimla.nic.in/notice_category/recruitment/",
+    "pages": [
+      "https://hpshimla.nic.in/notice_category/recruitment/",
+      "https://hpuna.nic.in/notice_category/recruitment/",
+      "https://hpsolan.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "JH",
+    "name": "Jharkhand|झारखंड",
+    "board": "https://www.jpsc.gov.in/",
+    "pages": [
+      "https://ranchi.nic.in/notice_category/recruitment/",
+      "https://dhanbad.nic.in/notice_category/recruitment/",
+      "https://bokaro.nic.in/notice_category/recruitment/",
+      "https://hazaribag.nic.in/notice_category/recruitment/",
+      "https://jamshedpur.nic.in/notice_category/recruitment/",
+      "https://giridih.nic.in/notice_category/recruitment/",
+      "https://deoghar.nic.in/notice_category/recruitment/",
+      "https://dumka.nic.in/notice_category/recruitment/",
+      "https://godda.nic.in/notice_category/recruitment/",
+      "https://palamu.nic.in/notice_category/recruitment/",
+      "https://ramgarh.nic.in/notice_category/recruitment/",
+      "https://garhwa.nic.in/notice_category/recruitment/",
+      "https://lohardaga.nic.in/notice_category/recruitment/",
+      "https://pakur.nic.in/notice_category/recruitment/",
+      "https://gumla.nic.in/notice_category/recruitment/",
+      "https://chatra.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "KA",
+    "name": "Karnataka|कर्नाटक",
+    "board": "https://cetonline.karnataka.gov.in/kea/",
+    "pages": [
+      "https://mysore.nic.in/en/notice_category/recruitment/",
+      "https://dharwad.nic.in/en/notice_category/recruitment/",
+      "https://hassan.nic.in/en/notice_category/recruitment/",
+      "https://mandya.nic.in/en/notice_category/recruitment/",
+      "https://tumkur.nic.in/en/notice_category/recruitment/",
+      "https://udupi.nic.in/en/notice_category/recruitment/",
+      "https://vijayapura.nic.in/en/notice_category/recruitment/",
+      "https://ballari.nic.in/en/notice_category/recruitment/",
+      "https://shivamogga.nic.in/en/notice_category/recruitment/",
+      "https://raichur.nic.in/en/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "KL",
+    "name": "Kerala|केरल",
+    "board": "https://www.keralapsc.gov.in/notifications/",
+    "pages": [
+      "https://kannur.nic.in/en/notice_category/recruitment/",
+      "https://trivandrum.nic.in/en/notice_category/recruitment/",
+      "https://kozhikode.nic.in/en/notice_category/recruitment/",
+      "https://kollam.nic.in/en/notice_category/recruitment/",
+      "https://alappuzha.nic.in/en/notice_category/recruitment/",
+      "https://wayanad.nic.in/en/notice_category/recruitment/",
+      "https://kottayam.nic.in/en/notice_category/recruitment/",
+      "https://palakkad.nic.in/en/notice_category/recruitment/",
+      "https://malappuram.nic.in/en/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "MP",
+    "name": "Madhya Pradesh|मध्य प्रदेश",
+    "board": "https://indore.nic.in/en/notice_category/recruitment/",
+    "pages": [
+      "https://indore.nic.in/en/notice_category/recruitment/",
+      "https://jabalpur.nic.in/en/notice_category/recruitment/",
+      "https://gwalior.nic.in/en/notice_category/recruitment/",
+      "https://ujjain.nic.in/en/notice_category/recruitment/",
+      "https://rewa.nic.in/en/notice_category/recruitment/",
+      "https://satna.nic.in/en/notice_category/recruitment/",
+      "https://betul.nic.in/en/notice_category/recruitment/",
+      "https://dewas.nic.in/en/notice_category/recruitment/",
+      "https://dhar.nic.in/en/notice_category/recruitment/",
+      "https://khandwa.nic.in/en/notice_category/recruitment/",
+      "https://khargone.nic.in/en/notice_category/recruitment/",
+      "https://ratlam.nic.in/en/notice_category/recruitment/",
+      "https://sehore.nic.in/en/notice_category/recruitment/",
+      "https://vidisha.nic.in/en/notice_category/recruitment/",
+      "https://shivpuri.nic.in/en/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "MH",
+    "name": "Maharashtra|महाराष्ट्र",
+    "board": "https://mpsc.gov.in/",
+    "pages": [
+      "https://pune.gov.in/en/notice_category/recruitment/",
+      "https://nagpur.gov.in/notice_category/recruitment/",
+      "https://solapur.gov.in/en/notice_category/recruitment/",
+      "https://mumbaisuburban.gov.in/en/notice_category/recruitment/",
+      "https://kolhapur.gov.in/en/notice_category/recruitment/",
+      "https://jalgaon.gov.in/en/notice_category/recruitment/",
+      "https://amravati.gov.in/en/notice_category/recruitment/",
+      "https://wardha.gov.in/en/notice_category/recruitment/",
+      "https://raigad.gov.in/en/notice_category/recruitment/",
+      "https://akola.gov.in/en/notice_category/recruitment/",
+      "https://yavatmal.gov.in/en/notice_category/recruitment/",
+      "https://washim.gov.in/en/notice_category/recruitment/",
+      "https://sindhudurg.gov.in/en/notice_category/recruitment/",
+      "https://latur.gov.in/en/notice_category/recruitment/",
+      "https://ratnagiri.gov.in/en/notice_category/recruitment/",
+      "https://gondia.gov.in/en/notice_category/recruitment/",
+      "https://palghar.gov.in/en/notice_category/recruitment/",
+      "https://dhule.gov.in/en/notice_category/recruitment/",
+      "https://beed.gov.in/en/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "MN",
+    "name": "Manipur|मणिपुर",
+    "board": "https://mpscmanipur.gov.in/",
+    "pages": [
+      "https://imphalwest.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "ML",
+    "name": "Meghalaya|मेघालय",
+    "board": "https://mpsc.meghalaya.gov.in/advertisements.html",
+    "pages": [
+      "https://eastkhasihills.gov.in/notice_category/recruitment/",
+      "https://mpsc.meghalaya.gov.in/advertisements.html"
+    ]
+  },
+  {
+    "code": "MZ",
+    "name": "Mizoram|मिज़ोरम",
+    "board": "https://mpsc.mizoram.gov.in/",
+    "pages": [
+      "https://lunglei.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "NL",
+    "name": "Nagaland|नागालैंड",
+    "board": "https://npsc.nagaland.gov.in/advertisement",
+    "pages": [
+      "https://kohima.nic.in/notice_category/recruitment/",
+      "https://dimapur.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "OD",
+    "name": "Odisha|ओडिशा",
+    "board": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+    "pages": [
+      "https://balangir.odisha.gov.in/notice/recruitment",
+      "https://debagada.odisha.gov.in/notice/recruitment",
+      "https://mayurbhanj.odisha.gov.in/notice/recruitment",
+      "https://sambalpur.odisha.gov.in/notice/recruitment",
+      "https://kalahandi.odisha.gov.in/notice/recruitment",
+      "https://bhadrak.odisha.gov.in/notice/recruitment",
+      "https://nabarangpur.odisha.gov.in/notice/recruitment",
+      "https://puri.odisha.gov.in/notice/recruitment"
+    ]
+  },
+  {
+    "code": "PB",
+    "name": "Punjab|पंजाब",
+    "board": "https://ludhiana.nic.in/notice_category/recruitment/",
+    "pages": [
+      "https://ludhiana.nic.in/notice_category/recruitment/",
+      "https://amritsar.nic.in/notice_category/recruitment/",
+      "https://jalandhar.nic.in/notice_category/recruitment/",
+      "https://patiala.nic.in/notice_category/recruitment/",
+      "https://bathinda.nic.in/notice_category/recruitment/",
+      "https://moga.nic.in/notice_category/recruitment/",
+      "https://hoshiarpur.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "RJ",
+    "name": "Rajasthan|राजस्थान",
+    "board": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA",
+    "pages": [
+      "https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA"
+    ]
+  },
+  {
+    "code": "SK",
+    "name": "Sikkim|सिक्किम",
+    "board": "https://spsc.sikkim.gov.in/Advertisement.html",
+    "pages": [
+      "https://gangtokdistrict.nic.in/notice_category/recruitment/",
+      "https://spsc.sikkim.gov.in/Advertisement.html"
+    ]
+  },
+  {
+    "code": "TN",
+    "name": "Tamil Nadu|तमिलनाडु",
+    "board": "https://www.tnpsc.gov.in/",
+    "pages": [
+      "https://chennai.nic.in/notice_category/recruitment/",
+      "https://madurai.nic.in/notice_category/recruitment/",
+      "https://coimbatore.nic.in/notice_category/recruitment/",
+      "https://salem.nic.in/notice_category/recruitment/",
+      "https://erode.nic.in/notice_category/recruitment/",
+      "https://dindigul.nic.in/notice_category/recruitment/",
+      "https://nilgiris.nic.in/notice_category/recruitment/",
+      "https://krishnagiri.nic.in/notice_category/recruitment/",
+      "https://tiruvarur.nic.in/notice_category/recruitment/",
+      "https://virudhunagar.nic.in/notice_category/recruitment/",
+      "https://tirunelveli.nic.in/notice_category/recruitment/",
+      "https://tiruppur.nic.in/notice_category/recruitment/",
+      "https://kancheepuram.nic.in/notice_category/recruitment/",
+      "https://thanjavur.nic.in/notice_category/recruitment/",
+      "https://tiruchirappalli.nic.in/notice_category/recruitment/",
+      "https://vellore.nic.in/notice_category/recruitment/",
+      "https://cuddalore.nic.in/notice_category/recruitment/",
+      "https://thoothukudi.nic.in/notice_category/recruitment/",
+      "https://theni.nic.in/notice_category/recruitment/",
+      "https://ariyalur.nic.in/notice_category/recruitment/",
+      "https://chengalpattu.nic.in/notice_category/recruitment/",
+      "https://dharmapuri.nic.in/notice_category/recruitment/",
+      "https://karur.nic.in/notice_category/recruitment/",
+      "https://kallakurichi.nic.in/notice_category/recruitment/",
+      "https://sivaganga.nic.in/notice_category/recruitment/",
+      "https://tenkasi.nic.in/notice_category/recruitment/",
+      "https://perambalur.nic.in/notice_category/recruitment/",
+      "https://namakkal.nic.in/notice_category/recruitment/",
+      "https://pudukkottai.nic.in/notice_category/recruitment/",
+      "https://tiruvallur.nic.in/notice_category/recruitment/",
+      "https://mayiladuthurai.nic.in/notice_category/recruitment/",
+      "https://ranipet.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "TS",
+    "name": "Telangana|तेलंगाना",
+    "board": "https://www.tgpsc.gov.in/",
+    "pages": [
+      "https://hyderabad.telangana.gov.in/notice_category/recruitment/",
+      "https://warangal.telangana.gov.in/notice_category/recruitment/",
+      "https://hanumakonda.telangana.gov.in/notice_category/recruitment/",
+      "https://nizamabad.telangana.gov.in/notice_category/recruitment/",
+      "https://karimnagar.telangana.gov.in/notice_category/recruitment/",
+      "https://khammam.telangana.gov.in/notice_category/recruitment/",
+      "https://adilabad.telangana.gov.in/notice_category/recruitment/",
+      "https://nalgonda.telangana.gov.in/notice_category/recruitment/",
+      "https://sangareddy.telangana.gov.in/notice_category/recruitment/",
+      "https://medak.telangana.gov.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "TR",
+    "name": "Tripura|त्रिपुरा",
+    "board": "https://tpsc.tripura.gov.in/direct-recruitment",
+    "pages": [
+      "https://westtripura.nic.in/notice_category/recruitment/",
+      "https://gomati.nic.in/notice_category/recruitment/",
+      "https://tpsc.tripura.gov.in/direct-recruitment"
+    ]
+  },
+  {
+    "code": "UP",
+    "name": "Uttar Pradesh|उत्तर प्रदेश",
+    "board": "https://uppsc.up.nic.in/",
+    "pages": [
+      "https://prayagraj.nic.in/notice_category/recruitment/",
+      "https://agra.nic.in/notice_category/recruitment/",
+      "https://meerut.nic.in/notice_category/recruitment/",
+      "https://gorakhpur.nic.in/notice_category/recruitment/",
+      "https://kanpurnagar.nic.in/notice_category/recruitment/",
+      "https://bareilly.nic.in/notice_category/recruitment/",
+      "https://mathura.nic.in/notice_category/recruitment/",
+      "https://aligarh.nic.in/notice_category/recruitment/",
+      "https://jhansi.nic.in/notice_category/recruitment/",
+      "https://ayodhya.nic.in/notice_category/recruitment/",
+      "https://moradabad.nic.in/notice_category/recruitment/",
+      "https://mirzapur.nic.in/notice_category/recruitment/",
+      "https://unnao.nic.in/notice_category/recruitment/",
+      "https://sitapur.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "UK",
+    "name": "Uttarakhand|उत्तराखंड",
+    "board": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "pages": [
+      "https://dehradun.nic.in/notice_category/recruitment/",
+      "https://haridwar.nic.in/notice_category/recruitment/",
+      "https://psc.uk.gov.in/candidate-corner/recruitment",
+      "https://nainital.nic.in/notice_category/recruitment/",
+      "https://almora.nic.in/notice_category/recruitment/",
+      "https://chamoli.nic.in/notice_category/recruitment/",
+      "https://pauri.nic.in/notice_category/recruitment/",
+      "https://tehri.nic.in/notice_category/recruitment/",
+      "https://pithoragarh.nic.in/notice_category/recruitment/",
+      "https://bageshwar.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "WB",
+    "name": "West Bengal|पश्चिम बंगाल",
+    "board": "https://darjeeling.gov.in/notice_category/recruitment/",
+    "pages": [
+      "https://north24parganas.gov.in/notice_category/recruitment/",
+      "https://darjeeling.gov.in/notice_category/recruitment/",
+      "https://hooghly.nic.in/notice_category/recruitment/",
+      "https://howrah.gov.in/notice_category/recruitment/",
+      "https://nadia.gov.in/notice_category/recruitment/",
+      "https://malda.gov.in/notice_category/recruitment/",
+      "https://bankura.gov.in/notice_category/recruitment/",
+      "https://purbamedinipur.gov.in/notice_category/recruitment/",
+      "https://jalpaiguri.gov.in/notice_category/recruitment/",
+      "https://purulia.gov.in/notice_category/recruitment/",
+      "https://murshidabad.gov.in/notice_category/recruitment/",
+      "https://coochbehar.gov.in/notice_category/recruitment/",
+      "https://birbhum.gov.in/notice_category/recruitment/",
+      "https://paschimbardhaman.gov.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "AN",
+    "name": "Andaman and Nicobar Islands|अंडमान और निकोबार द्वीपसमूह",
+    "board": "https://southandaman.nic.in/notice_category/recruitment/",
+    "pages": [
+      "https://southandaman.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "CH",
+    "name": "Chandigarh|चंडीगढ़",
+    "board": "https://gmch.gov.in/jobs-and-training",
+    "pages": [
+      "https://gmch.gov.in/jobs-and-training",
+      "https://chandigarh.dcourts.gov.in/notice-category/recruitments/"
+    ]
+  },
+  {
+    "code": "DN",
+    "name": "Dadra and Nagar Haveli and Daman and Diu|दादरा और नगर हवेली और दमन और दीव",
+    "board": "https://ddd.gov.in/notice-category/recruitments/",
+    "pages": [
+      "https://ddd.gov.in/notice-category/recruitments/"
+    ]
+  },
+  {
+    "code": "DL",
+    "name": "Delhi|दिल्ली",
+    "board": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+    "pages": [
+      "https://dmsouth.delhi.gov.in/notice_category/recruitment/",
+      "https://dmeast.delhi.gov.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "JK",
+    "name": "Jammu and Kashmir|जम्मू और कश्मीर",
+    "board": "https://jammu.nic.in/notice_category/recruitment/",
+    "pages": [
+      "https://jammu.nic.in/notice_category/recruitment/",
+      "https://srinagar.nic.in/notice_category/recruitment/",
+      "https://anantnag.nic.in/notice_category/recruitment/",
+      "https://pulwama.nic.in/notice_category/recruitment/",
+      "https://rajouri.nic.in/notice_category/recruitment/",
+      "https://udhampur.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "LA",
+    "name": "Ladakh|लद्दाख",
+    "board": "https://leh.nic.in/notice_category/recruitment/",
+    "pages": [
+      "https://leh.nic.in/notice_category/recruitment/",
+      "https://kargil.nic.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "LD",
+    "name": "Lakshadweep|लक्षद्वीप",
+    "board": "https://lakshadweep.gov.in/notice_category/recruitment/",
+    "pages": [
+      "https://lakshadweep.gov.in/notice_category/recruitment/"
+    ]
+  },
+  {
+    "code": "PY",
+    "name": "Puducherry|पुदुच्चेरी",
+    "board": "https://recruitment.py.gov.in/",
+    "pages": [
+      "https://puducherry-dt.gov.in/notice_category/recruitment/",
+      "https://karaikal.gov.in/notice_category/recruitment/"
+    ]
+  }
+]

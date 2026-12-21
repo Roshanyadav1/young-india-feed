@@ -1,0 +1,397 @@
+"""Collect public board pages. Only explicit application deadlines create jobs."""
+import regional, sys, details, crawl, reader
+import concurrent.futures as cf
+import hashlib
+import io
+import json
+import logging
+import os
+from pathlib import Path
+import re
+import tempfile
+import time
+from datetime import datetime, timezone, timedelta
+from urllib.parse import urljoin, urlparse
+import requests
+from bs4 import BeautifulSoup
+from pypdf import PdfReader
+
+logging.getLogger("pypdf").setLevel(logging.ERROR)
+IST = timezone(timedelta(hours=5, minutes=30))
+UP = 'https://www.upsc.gov.in/'
+KE = 'https://www.keralapsc.gov.in/'
+DL = 'https://dsssb.delhi.gov.in/'
+BH = 'https://bpsc.bihar.gov.in/'
+IB = 'https://www.ibps.in/'
+HOSTS = regional.HOSTS | {'www.rcfltd.com','opportunities.rbi.org.in','www.rbi.org.in','rbidocs.rbi.org.in'} | {urlparse(u).hostname for u in (UP, KE, DL, BH, IB)} | {'upsc.gov.in','keralapsc.gov.in','ibpsreg.ibps.in','upsconline.nic.in','thulasi.psc.kerala.gov.in'}
+ROOT = Path(__file__).resolve().parent
+CACHE = ROOT / '.cache'
+OUT = ROOT / 'public' / 'feed.json'
+NOW = datetime.now(IST)
+stamp = NOW.isoformat(timespec='seconds')
+
+def link(base, path):
+    url = urljoin(base,path.strip()).replace('http://','https://',1).replace(' ','%20')
+    p = urlparse(url)
+    if p.scheme!='https' or p.netloc not in HOSTS or re.search(r'[\s\\|]',url):
+        raise ValueError('unapproved URL')
+    return url
+
+def clean(text):
+    return ' '.join(text.replace('|',' · ').split())
+
+def uid(text):
+    return hashlib.sha256(text.encode()).hexdigest()[:18]
+
+def download(url):
+    for _ in range(4):
+        with requests.get(link(url,url), timeout=(8,55 if urlparse(url).hostname=="appsc.gov.in" else 24),stream=True,allow_redirects=False,
+                          headers={'User-Agent':'YoungIndia/1.0 public recruitment index'}) as r:
+            if r.is_redirect:
+                url=link(url,r.headers['location'])
+                continue
+            r.raise_for_status()
+            buf=bytearray()
+            for chunk in r.iter_content(65536):
+                buf.extend(chunk)
+                if len(buf)>12000000:
+                    raise ValueError('file too large')
+            return bytes(buf)
+    raise ValueError('redirect limit')
+
+def page(url):
+    return BeautifulSoup(download(url).decode('utf-8','replace'),'html.parser')
+
+def pdf(url, pages=4):
+    CACHE.mkdir(exist_ok=True)
+    dest=CACHE/(uid(url+str(pages))+'.txt')
+    if dest.exists() and time.time()-dest.stat().st_mtime<20000:
+        return dest.read_text()
+    raw=download(url)
+    doc=PdfReader(io.BytesIO(raw))
+    text=clean(' '.join(p.extract_text() for p in doc.pages[:pages]))
+    if text: dest.write_text(text)
+    return text
+
+def extract(text, start, stop, limit=480):
+    part=re.search(start+r'\s*(.+?)(?='+stop+r'|$)',text,re.I)
+    if not part: return ''
+    result=part[1].strip(' :-')
+    return result if len(result)<=limit else result[:limit].rsplit(' ',1)[0]+'…'
+
+def notice(org,title,url,day=''):
+    return dict(id=uid(url+title),org=org,title=clean(title)[:260],url=url,date=day)
+
+def job(org,title,ref,end,url,portal,apply,identifier=None):
+    return dict(id=identifier or uid(str(org)+ref),title=clean(title),org=org,ref=ref,
+                end=end.isoformat(),pdf=url,portal=portal,apply=apply,level=0,seen=stamp,
+                criteria='See the eligibility section in the notice.|पात्रता के लिए विज्ञापन देखें।',
+                exam='No separate syllabus matched. Check the official notice.|अलग पाठ्यक्रम नहीं मिला। आधिकारिक सूचना देखें।',topics=[])
+
+def upsc():
+    base=UP+'active-examinations/'
+    records=[]; news=[]
+    rows=page(base).select('tr.exam-table-row')
+    if not rows: raise ValueError('no UPSC rows')
+    for row in rows:
+        name,ref,_,date=[clean(x.text) for x in row.select('td')][:4]
+        if date in ('NA','—','-',''): continue
+        end=datetime.strptime(date,'%d %b %Y, %I:%M %p').replace(tzinfo=IST)
+        if end<=NOW: continue
+        dest=link(base,row.a['href'])
+        body=download(dest).decode().replace(chr(92)+'"','"')
+        match=re.search(r'"notificationUrl":"([^"]+\.pdf)"',body,re.I)
+        published=re.search(r'"uploadDate":"(\d+ \w{3} \d{4})"',body)
+        day=datetime.strptime(published[1],'%d %b %Y').date().isoformat() if published else ''
+        news.append(notice(0,name,dest,day))
+        if not match: continue
+        url=link(dest,match[1])
+        if ref=='—': ref='Departmental exam '+str(end.year)
+        j=job(0,name,ref,end,url,dest,'https://upsconline.nic.in/',uid(dest))
+        if 'LDCE' in name:
+            j['extra']='Departmental competition. Check service restrictions.|विभागीय परीक्षा। सेवा संबंधी शर्तें देखें।'
+        records.append(j)
+    return records,news
+
+def ads():
+    dest=UP+'advertisements/'
+    raw=download(dest).decode()
+    urls=list(dict.fromkeys(re.findall(r'https://www\.upsc\.gov\.in/uploads/[^ "\\]+Engl[^ "\\]+\.pdf',raw,re.I)))
+    if not urls: raise ValueError('no advertisement links')
+    records=[];news=[]
+    for url in urls[:6]:
+        text=pdf(link(dest,url),100)
+        title=re.search(r'ADVERTISEMENT NO\.\s*([\d/]+)',text,re.I)
+        if not title: continue
+        ref=title[1]
+        posted=re.search(r'(\d{6,8})\.pdf',url)
+        day=datetime.strptime(posted[1],'%d%m%y' if len(posted[1])==6 else '%d%m%Y').date().isoformat() if posted else ''
+        news.append(notice(0,'Recruitment advertisement '+ref,url,day))
+        match=re.search(r'closing date for submission of online recruitment applications? through website is (\d{4}) hrs on (\d\d-\d\d-\d{4})',text,re.I)
+        if not match: continue
+        end=datetime.strptime(match[2]+match[1],'%d-%m-%Y%H%M').replace(tzinfo=IST)
+        if end<=NOW: continue
+        for segment in re.split(r'\d+\.\s*\(Vacancy No\.\s*(\d{11})\)',text)[2::2]:
+            name=extract(segment,r'vacanc(?:ies|y) for the post of',r' in | under | RESERVATION',140)
+            if not name: continue
+            j=job(0,name,ref,end,url,dest,'https://upsconline.nic.in/',uid(url+name))
+            age=extract(segment,r' AGE:',r' ESSENTIAL',170)
+            req=extract(segment,r'ESSENTIAL QUALIFICATIONS?:',r' DESIRABLE| DUTIES:',700)
+            if req: j['criteria']=clean('Age: '+age+' '+req if age else req)
+            records.append(j)
+    return records,news
+
+def sections(text):
+    age=extract(text,r'[67]\s*[.)]?\s*Age(?:\s+limit)?\s*[:–-]?',r'Note|[78]\s*[.)]?\s*Qualif',190)
+    req=extract(text,r'[78]\s*[.)]?\s*Qualifications?\s*[:–-]?',r'Note|[89]\s*\.\s*[A-Z]|Mode of|Method of',520)
+    return clean((('Age: '+age+' ') if age else '')+req) if req else ''
+
+def enrich(j):
+    try:
+        text=pdf(j['pdf']) if j['org']==1 else ''
+        if j['org']==1:
+            ref=re.search(r'CATEGORY\s*(?:NO|NUMBER)\.?\s*:?\s*(\d+)\s*/\s*(\d{4})',text[:200].replace(' ',''),re.I)
+            if ref and '/'.join(ref.groups())==j['ref']:
+                j['criteria']=sections(text) or j['criteria']
+            elif ref and re.fullmatch(r'\d+[&-]\d+/\d{4}',j['ref']):
+                start,stop,year=re.split('[&/-]',j['ref'])
+                heading=text[:95].replace(' ','').replace('-'+year,'/'+year)
+                if start+'/'+year+'-'+stop+'/'+year in heading:
+                    req=extract(text,r'[78]\s*[.)]?\s*Qualifications?\s*[:–-]?',r'Note|[89]\s*\.\s*[A-Z]|Mode of|Method of',440)
+                    if req:
+                        j['criteria']='Check category-specific age, community and service restrictions. Qualification excerpt: '+req
+        else:
+            if 'CBI (DSP) LDCE' in j['title']:
+                j['criteria']='Restricted to eligible CBI department candidates. See the examination rules for service and physical requirements.|केवल पात्र सीबीआई विभागीय उम्मीदवारों के लिए। सेवा और शारीरिक मानकों के लिए परीक्षा नियम देखें।'
+            dest=CACHE/(uid(j['pdf'])+'.json')
+            if dest.exists() and time.time()-dest.stat().st_mtime<20000:
+                parts=json.loads(dest.read_text())
+            else:
+                document=PdfReader(io.BytesIO(download(j['pdf'])))
+                parts={}
+                for number,p in enumerate(document.pages[:55],1):
+                    content=clean(p.extract_text())
+                    if 'syllabus' not in parts and re.search(r'\b(?:syllabus of (?:the )?examination|part [ab] [–-] syllabus|syllabus (?:paper|mathematics|english|for)|scheme and syllabus)\b',content,re.I):
+                        parts['syllabus']=j['pdf']+'#page='+str(number)
+                    if 'criteria' not in parts:
+                        req=extract(content,r'(?:educational qualifications?|conditions? of eligibility|eligibility conditions?)\s*[:–-]',r'Note:|Fee:',480)
+                        if len(req)>80: parts['criteria']=req
+                dest.write_text(json.dumps(parts))
+            j.update(parts)
+            if j.get('syllabus'): j['exam']='See syllabus in the examination PDF.|परीक्षा के पीडीएफ में पाठ्यक्रम देखें।'
+    except Exception as e:
+        print('PDF unavailable',j['ref'],type(e).__name__,flush=True)
+    return j
+
+def kerala():
+    data=[];news=[]
+    rows=[r for r in page(KE+'notifications').select('tr') if r.select_one('td a')]
+    if not rows: raise ValueError('no gazettes')
+    for row in rows:
+        end=datetime.strptime(row.select('td')[-1].text.strip(),'%d-%m-%Y').replace(tzinfo=IST)+timedelta(days=1)
+        if end<=NOW: continue
+        dest=link(KE,row.a['href'])
+        day=datetime.strptime(clean(row.a.text)[-10:],'%d/%m/%Y').date().isoformat()
+        news.append(notice(1,row.a.text,dest,day))
+        entries=page(dest).select('a[href*=".pdf"]')
+        found=0
+        for a in entries:
+            name=clean(a.text)
+            m=re.search(r'\(?Cat\.?\s*No\.?\s*([\d &-]+/\d{4})',name,re.I)
+            if not m: continue
+            found+=1
+            ref=m[1].replace(' ','')
+            url=link(dest,a['href'])
+            j=job(1,name[:m.start()].strip(' .-'),ref,end,url,dest,'https://thulasi.psc.kerala.gov.in/thulasi/')
+            j['day']=day
+            if '&' in ref or '-' in ref:
+                j['extra']='Multiple categories. Check the exact category in the PDF.|कई श्रेणियाँ हैं। पीडीएफ में सही श्रेणी देखें।'
+            data.append(j)
+        if not found: raise ValueError('empty gazette')
+    try:
+        for a in page(KE+'syllabus1').select('a[href*=".pdf"]'):
+            ids=re.findall(r'(?<!\d)\d{1,4}/\d{4}',a.text)
+            for j in data:
+                if j['ref'] in ids:
+                    j['syllabus']=link(KE,a['href'])
+                    j['exam']='See the official syllabus below.|नीचे आधिकारिक पाठ्यक्रम देखें।'
+    except Exception as e: print('Syllabus index unavailable',type(e).__name__)
+    return data,news
+
+def delhi():
+    items=[]
+    for a in page(DL+'dsssb-vacancies').select('li a.tab-view[href*=".pdf"]'):
+        date=re.search(r'\d{2}-\d{2}-\d{4}',a.parent.text)
+        if date:
+            day=datetime.strptime(date[0],'%d-%m-%Y').date().isoformat()
+            items.append(notice(7,a.parent.select_one('.tab-title').text,link(DL,a['href']),day))
+    if not items: raise ValueError('no Delhi notices')
+    return [],items[:10]
+
+def bihar():
+    items=[]
+    for a in page(BH).select('a[href*=".pdf"]'):
+        if re.search(r'(?:notice|verification|result|admit card|advertisement|examination)',a.text,re.I):
+            items.append(notice(8,a.text,link(BH,a['href'])))
+    if not items: raise ValueError('no BPSC notices')
+    return [],items[:8]
+
+def banking():
+    items=[]
+    for a in page(IB).select('a[href*="ibpsreg.ibps.in"]'):
+        name=clean(a.get_text(' ',strip=True))
+        m=re.search(r'Registration From (\d\d-\w{3}-\d{4})',name)
+        if m and re.match(r'(SBI|RBI|IPPB|RCF|DPA|NABARD|SIDBI)\b',name):
+            items.append(notice(4,name[:m.start()],link(IB,a['href']),datetime.strptime(m[1],'%d-%b-%Y').date().isoformat()))
+    if not items: raise ValueError('no dated registrations')
+    return [],items
+
+def rcf():
+    dest='https://www.rcfltd.com/hrrecruitment/recruitment-1'
+    jobs=[]; news=[]
+    cards=page(dest).select('.card-body')
+    if not cards: raise ValueError('no recruitment cards')
+    for card in cards:
+        a=card.select_one('a[href^="https://ibpsreg.ibps.in/"]')
+        if not a or not re.fullmatch(r'https://ibpsreg.ibps.in/\w+/',a['href']): continue
+        content=clean(card.get_text(' ',strip=True))
+        date=re.search(r'Last date for on-line registration of application by candidates (\d{2}\.\d{2}\.\d{4}) at (\d+:\d{2} [ap]m)',content,re.I)
+        if not date: continue
+        end=datetime.strptime(' '.join(date.groups()),'%d.%m.%Y %I:%M %p').replace(tzinfo=IST)
+        if end<=NOW: continue
+        name=content.split('Activity Date')[0].split('by candidates for')[-1].replace('”','').strip(' “')
+        start=re.search(r'\d{2}\.\d{2}\.\d{4}',content)
+        day=datetime.strptime(start[0],'%d.%m.%Y').date().isoformat() if start else ''
+        row=next((row for row in card.select('tr') if re.search('Download (Revised )?Detailed Advertisement',row.text,re.I) and row.a),None)
+        if row is None: continue
+        url=link(dest,row.a['href'])
+        j=job(9,name.title(),'RCF · '+day,end,url,dest,link(dest,a['href']),uid(a['href']))
+        j['criteria']='Qualifications vary by post. Read the table in the advertisement.|योग्यता पद के अनुसार बदलती है। विज्ञापन की तालिका देखें।'
+        if 'Direct Skill Test' in content:
+            j['exam']='Direct skill test. Check the trade-specific requirements in the PDF.|सीधा कौशल परीक्षण। पीडीएफ में ट्रेड की शर्तें देखें।'
+        for row in card.select('tr'):
+            if row.a and re.search('corrigendum|cancellation',row.text,re.I):
+                j['correction']=link(dest,row.a['href'])
+                j['extra']=clean(row.get_text(' ',strip=True)).replace('Click Here','')[:210]
+                news.append(notice(9,j['extra'],j['correction']))
+        try:
+            text=pdf(url,35)
+        except Exception as e:
+            print('RCF PDF unavailable',type(e).__name__)
+            text=''
+        if 'Advertisement No: 15072026' in text and 'TECHNICIAN (MECHANICAL) TRAINEE' in text and 'Total 56' in text:
+            j.update(ref='15072026',title='Technician trainees & equipment attendants|तकनीशियन प्रशिक्षु और उपकरण परिचर',
+                     criteria='56 posts. Trainees need an eligible mechanical, electrical or instrumentation diploma and the prescribed training. Equipment attendants have separate licence and experience rules. Compare your route in Table 2 as of 1 February 2026.|56 पद। प्रशिक्षु के लिए संबंधित मैकेनिकल, इलेक्ट्रिकल या इंस्ट्रूमेंटेशन डिप्लोमा और निर्धारित प्रशिक्षण। उपकरण परिचर के लिए लाइसेंस व अनुभव की अलग शर्तें। 1 फरवरी 2026 के अनुसार तालिका 2 देखें।')
+            if '80 questions' in text and 'General English' in text:
+                j.update(exam='Online test followed by a role-specific skill test.|ऑनलाइन परीक्षा के बाद पद के अनुसार कौशल परीक्षा।',
+                         topics=['90 minutes. 80 trade questions and 20 on English, maths, reasoning and general knowledge.|90 मिनट। विषय के 80 प्रश्न और अंग्रेज़ी, गणित, तर्क व सामान्य ज्ञान के 20 प्रश्न।'])
+        if 'Advertisement No: 05122026' in text and 'NURSE GRADE II' in text and 'Total 07' in text:
+            j.update(ref='05122026',title='Nurse, X-ray technician, crane & boiler roles|नर्स, एक्स-रे तकनीशियन, क्रेन और बॉयलर पद',
+                     criteria='7 positions. Crane attendants need SSC, heavy vehicle and mobile crane licences. Nursing, X-ray and boiler posts each require different training. Check experience, registration and age in Table 2 as of 1 December 2026.|7 पद। क्रेन परिचर के लिए SSC, भारी वाहन और मोबाइल क्रेन लाइसेंस। अन्य पदों के लिए अलग प्रशिक्षण। 1 दिसंबर 2026 को अनुभव, पंजीकरण और आयु तालिका 2 में जाँचें।')
+            if 'The Skill test will consist' in text:
+                j['topics']=['Boiler operation tests practical skills and safety. Crane roles include driving. Nurse and X-ray roles cover equipment, patient preparation, safety and computer awareness.|बॉयलर के लिए व्यावहारिक कौशल और सुरक्षा, क्रेन के लिए ड्राइविंग। नर्स और एक्स-रे के लिए उपकरण, रोगी की तैयारी, सुरक्षा और कंप्यूटर ज्ञान।']
+        jobs.append(j)
+        news.append(notice(9,j['title'].split('|')[0],url,day))
+    return jobs,news
+
+def rbi():
+    """Read the live vacancy index. A job needs a dated registration on IBPS."""
+    root='https://opportunities.rbi.org.in/Scripts/Vacancies.aspx'
+    listing=page(root)
+    day=None;news=[];posts=[];known=set();checked=False
+    for row in listing.select('tr'):
+        label=clean(row.get_text(' ',strip=True))
+        try:
+            day=datetime.strptime(label,'%b %d, %Y').date()
+            checked=True
+            continue
+        except ValueError:pass
+        if not day or not 0<=(NOW.date()-day).days<=90:continue
+        a=row.select_one('td.link2 > a[href]')
+        if not a or not re.fullmatch(r'bs_viewcontent\.aspx\?Id=\d+',a['href'],re.I):continue
+        url=link(root,a['href'])
+        if url in known:continue
+        known.add(url)
+        title=clean(a.get_text(' ',strip=True))
+        news.append(notice(10,title,url,day.isoformat()))
+        if not re.match(r'Recruitment (?:for|of)',title,re.I):continue
+        board=page(url)
+        forms={x['href'] for x in board.select('a[href]') if
+               re.fullmatch(r'https://ibpsreg\.ibps\.in/[a-zA-Z0-9_]+/',x['href'])}
+        if len(forms)!=1:continue
+        apply=link(url,forms.pop())
+        body=clean(page(apply).get_text(' ',strip=True))
+        end=re.search(r'Closure of registration of application (\d{2}/\d{2}/\d{4})\s*\(?(\d{2}:\d{2} [AP]M)',body,re.I)
+        if not end:continue
+        when=datetime.strptime(' '.join(end.groups()),'%d/%m/%Y %I:%M %p').replace(tzinfo=IST)
+        if when<=NOW:continue
+        ref='RBI '+url.split('=')[-1]
+        if url.endswith('Id=5241') and apply.endswith('/rbiocsgaug26/'):
+            ref='PY 2026'
+            title='Grade A Officer (General) · CSG'
+        j=job(10,title,ref,when,url,url,apply)
+        content=clean(board.get_text(' ',strip=True))
+        j['exam']=extract(content,r'10 Scheme of Selection',r'Important Instructions',380) or j['exam']
+        j['criteria']=extract(content,r'Minimum Educational Qualifications',r'Note|6\s+Age',560) or j['criteria']
+        posts.append(j)
+    if not checked:raise ValueError('RBI vacancy layout changed')
+    return posts,news
+
+boards=[upsc,ads,kerala,delhi,bihar,banking,rcf,rbi]
+
+def collect(last):
+    jobs={};news={};health={}
+    for i,fn in enumerate(boards):
+        crawl.status('boards',i,len(boards))
+        source=fn.__name__
+        try:
+            posts,items=fn()
+            health[source]=stamp
+        except Exception as e:
+            print(source,type(e).__name__,str(e)[:100],flush=True)
+            posts=[j for j in last.get('jobs',[]) if j['source']==source and datetime.fromisoformat(j['end'])>NOW]
+            items=[n for n in last.get('updates',[]) if n['source']==source]
+            health[source]=None
+        for j in posts:
+            jobs[j['id']]={**j,'source':source}
+        for n in items:
+            if n['url'] not in [x['url'] for x in news.values()]:
+                news[n['id']]={**n,'source':source}
+        print(source,len(posts),len(items),flush=True)
+    if not any(health.values()) and not os.environ.get('YI_RUN'):
+        raise RuntimeError('no job boards accessible, retaining previous feed')
+    return dict(version=1,generated=stamp,health=health,jobs=list(jobs.values()),
+                updates=sorted(news.values(),key=lambda n:n['date'],reverse=True))
+
+def publish(data):
+    OUT.parent.mkdir(exist_ok=True)
+    with tempfile.NamedTemporaryFile(mode='w',dir=OUT.parent,delete=False) as f:
+        json.dump(data,f,ensure_ascii=False,separators=(',',':'))
+    os.chmod(f.name,0o644)
+    os.replace(f.name,OUT)
+
+def main():
+    last=json.loads(OUT.read_text()) if OUT.exists() else {}
+    data=collect(last)
+    crawl.status('guides')
+    with cf.ThreadPoolExecutor(2) as pool:
+        list(pool.map(enrich,[j for j in data['jobs'] if j['source'] in ('kerala','upsc') and j['seen']==stamp]))
+    data['updates']=[n for n in data['updates'] if n['org']!=4 or not any(n['url']==j['apply'] for j in data['jobs'])]
+    regional.extend(sys.modules[__name__],data,last)
+    details.enrich(sys.modules[__name__],data)
+    if not any(data['health'].values()):raise RuntimeError('No sites responded')
+    crawl.trim(sys.modules[__name__],data)
+    # Make current listings available while scans run. Preserve previously
+    # extracted clues for the same PDF until we have a fresh reading.
+    prior={j['pdf']:j['readings'] for j in last.get('jobs',[]) if j.get('readings')}
+    early={**data,'jobs':[dict(j,readings=prior[j['pdf']]) if j['pdf'] in prior else j for j in data['jobs']]}
+    publish(early)
+    reader.process(sys.modules[__name__],data)
+    data['generated']=datetime.now(IST).isoformat(timespec='seconds')
+    crawl.trim(sys.modules[__name__],data)
+    publish(data)
+    crawl.status('done',len(data['jobs']),len(data['updates']),data['documents']['incomplete'])
+    print('Published',len(data['jobs']),'jobs and',len(data['updates']),'updates')
+
+if __name__=='__main__':
+    with crawl.session():main()
