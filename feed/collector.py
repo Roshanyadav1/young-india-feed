@@ -12,7 +12,7 @@ import re
 import tempfile
 import time
 from datetime import datetime, timezone, timedelta
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, unquote
 import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
@@ -26,7 +26,14 @@ BH = 'https://bpsc.bihar.gov.in/'
 IB = 'https://www.ibps.in/'
 SSC = 'https://ssc.gov.in/'
 RR = 'https://rrb.indianrailways.gov.in/'
-HOSTS = regional.HOSTS | {'www.rcfltd.com','opportunities.rbi.org.in','www.rbi.org.in','rbidocs.rbi.org.in'} | {urlparse(u).hostname for u in (UP, KE, DL, BH, IB, SSC, RR)} | {'upsc.gov.in','keralapsc.gov.in','ibpsreg.ibps.in','upsconline.nic.in','thulasi.psc.kerala.gov.in'}
+ISRO = 'https://www.isro.gov.in/'
+DRDO = 'https://www.drdo.gov.in/drdo/en/offerings/vacancies'
+RAC = 'https://rac.gov.in/'
+IAF = 'https://indianairforce.nic.in/'
+AFCAT = 'https://afcat.edcil.co.in/'
+# Organisation ids after the regions. The app lists them in the same order.
+ISRO_ORG, DRDO_ORG, IAF_ORG = (11+len(regional.REGIONS)+i for i in range(3))
+HOSTS = regional.HOSTS | {'www.rcfltd.com','opportunities.rbi.org.in','www.rbi.org.in','rbidocs.rbi.org.in'} | {urlparse(u).hostname for u in (UP, KE, DL, BH, IB, SSC, RR, ISRO, DRDO, RAC, IAF, AFCAT)} | {'upsc.gov.in','keralapsc.gov.in','ibpsreg.ibps.in','upsconline.nic.in','thulasi.psc.kerala.gov.in'}
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / '.cache'
 OUT = ROOT / 'public' / 'feed.json'
@@ -472,7 +479,138 @@ def rrb():
         if not read_any: raise ValueError('Railway notice layout changed')
     return jobs,news
 
-boards=[upsc,ads,kerala,delhi,bihar,banking,rcf,rbi,ssc,rrb]
+MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
+
+def read_date(text):
+    """A date such as 'May 19, 2026', '19 th June 2026', '18 DEC 26' or '19.06.2026'."""
+    t=re.sub(r'(\d)\s*(?:st|nd|rd|th)\b',r'\1',text,flags=re.I).strip()
+    m=re.fullmatch(r'(\d{1,2})[./-](\d{1,2})[./-](\d{4})',t)
+    if m: day,month,year=map(int,m.groups())
+    else:
+        m=re.fullmatch(r'(\d{1,2})\s*([A-Za-z]{3,})\.?,?\s*(\d{4}|\d{2})',t)
+        if m: day,name,year=m.groups()
+        else:
+            m=re.fullmatch(r'([A-Za-z]{3,})\.?\s*(\d{1,2}),?\s*(\d{4})',t)
+            if not m: return None
+            name,day,year=m.groups()
+        if name[:3].lower() not in MONTHS: return None
+        day,month,year=int(day),MONTHS.index(name[:3].lower())+1,int(year)
+    if year<100: year+=2000
+    return datetime(year,month,day,23,59,tzinfo=IST)
+
+WRITTEN_DATE = r'(\d{1,2}(?:\s*(?:st|nd|rd|th))?[\s./-]*(?:[A-Za-z]{3,}|\d{1,2})[\s./,-]*(?:20)?\d{2})'
+
+def isro():
+    """Opening and closing dates from the ISRO current opportunities page."""
+    listing=ISRO+'CurrentOpportunities.html'
+    jobs=[];news=[];found=0
+    for row in page(listing).select('div.row'):
+        cells=[clean(x.get_text(' ')) for x in row.find_all('div',recursive=False)]
+        a=row.select_one('a[href$=".html"]')
+        if len(cells)!=6 or not a: continue
+        start,end=read_date(cells[3]),read_date(cells[4])
+        if not end: continue
+        found+=1
+        url=link(listing,a['href'])
+        if start and 0<=(NOW.date()-start.date()).days<=90:
+            news.append(notice(ISRO_ORG,cells[1],url,start.date().isoformat()))
+        if end<=NOW: continue
+        j=job(ISRO_ORG,cells[1],cells[2],end,url,listing,url,uid('isro'+cells[2]))
+        if start and start<end: j['starts']=start.replace(hour=0,minute=0).isoformat()
+        jobs.append(j)
+    if not found: raise ValueError('ISRO listing layout changed')
+    return jobs,news
+
+def drdo():
+    """Laboratory notices: apprentices, research fellows and technical posts.
+
+    The site gives the dates a notice is displayed, which are not always the
+    application deadline, so these are marked as notices.
+    """
+    jobs=[];news=[];seen=set()
+    for number in range(5):
+        url=DRDO+('?page='+str(number) if number else '')
+        current=0
+        for a in page(url).select('a[href*="/offerings/vacancies/"]'):
+            card=a
+            while card is not None and 'End Date' not in card.get_text(): card=card.parent
+            if card is None: continue
+            parts=list(card.stripped_strings)
+            if parts.count('End Date')!=1: continue
+            dest=link(DRDO,a['href'])
+            if dest in seen: continue
+            seen.add(dest)
+            start=read_date(parts[parts.index('Start Date')+1])
+            last=read_date(parts[parts.index('End Date')+1])
+            # A notice left on display for months is past its application window.
+            if not start or not last or last<=NOW or (NOW-start).days>180: continue
+            current+=1
+            title=parts[0]
+            # Result lists and openings only for retired officials or students on internship.
+            if re.search(r'\b(?:list of|selected|shortlisted|result|retired|internship)',title,re.I): continue
+            news.append(notice(DRDO_ORG,title,dest,start.date().isoformat()))
+            ref=parts[parts.index('Advertisement No')+1]
+            if ref=='Published Date': ref='Published '+start.strftime('%d-%m-%Y')
+            j=job(DRDO_ORG,title[:245],ref,
+                  last.replace(hour=0,minute=0)+timedelta(days=1),dest,DRDO,'',uid(dest))
+            j.update(day=start.date().isoformat(),dateOnly=True,indexOnly=True)
+            jobs.append(j)
+        if not current: break
+    if not seen: raise ValueError('DRDO listing layout changed')
+    return jobs,news
+
+def rac():
+    """Scientist recruitment advertisements from the DRDO assessment centre."""
+    files={}
+    for a in page(RAC).select('a[href*=".pdf"]'):
+        m=re.search(r'advt_(\d+)(?:_v\d+)?(_brief)?\.pdf',a['href'])
+        if m: files.setdefault(int(m[1]),link(RAC,a['href']))
+    if not files: raise ValueError('no RAC advertisements')
+    jobs=[]
+    for number in sorted(files,reverse=True)[:4]:
+        text=pdf(files[number],8)
+        dates=[read_date(x) for x in re.findall(r'(?:closing|last) date[^0-9]{0,90}?'+WRITTEN_DATE,text,re.I)]
+        dates=[d for d in dates if d]
+        if not dates or max(dates)<=NOW: continue
+        ref='Advertisement '+str(number)
+        j=job(DRDO_ORG,'DRDO scientists · '+ref,ref,max(dates),files[number],RAC,RAC,uid('rac'+str(number)))
+        jobs.append(j)
+    return jobs,[]
+
+def iaf():
+    """AFCAT officer entry. Other Air Force entries have no readable source yet."""
+    home=page(AFCAT)
+    banner=clean(home.get_text(' '))
+    notices={}
+    for a in home.select('a[href*=".pdf"]'):
+        m=re.search(r'Notification for AFCAT (\d+) of (\d{4})',unquote(a['href']),re.I)
+        if m: notices[(m[2],m[1])]=link(AFCAT,a['href'])
+    if not notices: raise ValueError('no AFCAT notification')
+    year,number=max(notices)
+    name='AFCAT '+number.zfill(2)+'/'+year
+    text=pdf(notices[(year,number)],3)
+    window=re.search(r'submission\s*of\s*Online\s*Applications?\W*'+WRITTEN_DATE+r'.{0,20}?\bto\s*'+WRITTEN_DATE,text,re.I)
+    start,end=(read_date(window[1]),read_date(window[2])) if window else (None,None)
+    if not start or not end: raise ValueError('no AFCAT application window')
+    extended=re.search(re.escape(name)+r'\s+HAS BEEN EXTENDED FROM .{5,20}? TO '+WRITTEN_DATE,banner,re.I)
+    if extended: end=max(end,read_date(extended[1]) or end)
+    news=[]
+    if 0<=(NOW.date()-start.date()).days<=90:
+        news.append(notice(IAF_ORG,name+' notification',IAF+'#'+uid(name)[:8],start.date().isoformat()))
+    if end<=NOW: return [],news
+    j=job(IAF_ORG,'Air Force officer entry · '+name,name,end,IAF,IAF,IAF,uid(name))
+    j['starts']=start.replace(hour=0,minute=0).isoformat()
+    j['extra']='Apply at afcat.edcil.co.in, the website named in the notification.|afcat.edcil.co.in पर आवेदन करें, जो अधिसूचना में दी गई वेबसाइट है।'
+    return [j],news
+
+# These sites do not answer GitHub's servers. A check from another machine
+# (scripts/refresh.sh) stays valid for two days.
+HOME_ONLY = {'ssc','rrb'}
+
+def recent(value):
+    return bool(value) and NOW-datetime.fromisoformat(value)<timedelta(hours=48)
+
+boards=[upsc,ads,kerala,delhi,bihar,banking,rcf,rbi,ssc,rrb,isro,drdo,rac,iaf]
 
 def collect(last):
     jobs={};news={};health={}
@@ -486,7 +624,8 @@ def collect(last):
             print(source,type(e).__name__,str(e)[:100],flush=True)
             posts=[j for j in last.get('jobs',[]) if j['source']==source and datetime.fromisoformat(j['end'])>NOW]
             items=[n for n in last.get('updates',[]) if n['source']==source]
-            health[source]=None
+            checked=last.get('health',{}).get(source)
+            health[source]=checked if source in HOME_ONLY and recent(checked) else None
         for j in posts:
             jobs[j['id']]={**j,'source':source}
         for n in items:

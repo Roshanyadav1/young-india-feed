@@ -1,6 +1,11 @@
 name: Young India recruitment feed
 on:
   workflow_dispatch:
+    inputs:
+      snapshot:
+        description: Publish the committed feed.json without collecting
+        type: boolean
+        default: false
   schedule:
     - cron: '19 */6 * * *'
 permissions: {}
@@ -21,14 +26,21 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
+      - name: Package the committed snapshot
+        if: ${{ inputs.snapshot }}
+        run: |
+          PYTHONPATH=feed python -c "import json,split; split.build(json.load(open('feed/public/feed.json')),'site')"
       - name: Install OCR tools and verified language models
+        if: ${{ !inputs.snapshot }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends tesseract-ocr poppler-utils
           python -m pip install -r feed/requirements.txt
           python feed/install_models.py
       - run: python -m unittest discover -s feed
+        if: ${{ !inputs.snapshot }}
       - name: Collect jobs, notices and OCR evidence
+        if: ${{ !inputs.snapshot }}
         run: |
           cp feed/public/feed.json "$RUNNER_TEMP/previous.json"
           python feed/collector.py

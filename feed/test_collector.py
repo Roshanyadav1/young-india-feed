@@ -29,6 +29,18 @@ class Checks(unittest.TestCase):
         html='<table><tr class="publicR"><td>1</td><td>09/2026</td><td>Notification</td><td>Detailed notice</td><td>05-11-2026</td><td><select><option value="/-/image/a.pdf/x">English</option></select></td></tr></table>'
         title,day,url=c.rail_rows(html)[0]
         self.assertEqual((title,str(day),url),('Detailed notice','2026-11-05',c.RR+'-/image/a.pdf/x'))
+    def test_written_dates(self):
+        for text in ('May 19, 2026','19 th May 2026','19 MAY 26','19.05.2026','May 19,2026'):
+            self.assertEqual(c.read_date(text).date().isoformat(),'2026-05-19',text)
+        self.assertIsNone(c.read_date('to be announced'))
+    def test_home_check_is_kept_for_two_days(self):
+        def ssc(): raise ValueError('blocked')
+        def kerala(): return [],[]
+        for hours,kept in ((3,True),(60,False)):
+            checked=(c.NOW-c.timedelta(hours=hours)).isoformat()
+            with patch.object(c,'boards',[ssc,kerala]):
+                health=c.collect({'health':{'ssc':checked}})['health']
+            self.assertEqual(health['ssc'],checked if kept else None)
     def test_outage(self):
         def upsc(): raise ValueError('unavailable')
         def kerala(): return [],[]
