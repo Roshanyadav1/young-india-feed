@@ -4,6 +4,7 @@ import os,json,sys
 from datetime import datetime
 from urllib.parse import urlparse
 import collector as c
+import split
 
 def check(data,previous):
     if data['version']!=1 or not isinstance(data['updates'],list) or not isinstance(data['jobs'],list):
@@ -41,5 +42,4 @@ if __name__=='__main__':
     if ok<total or feed['documents']['incomplete']:print('::warning::'+result)
     if 'GITHUB_STEP_SUMMARY' in os.environ:
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:print(result,file=out)
-    Path('site').mkdir(exist_ok=True)
-    Path('site/feed.json').write_bytes(raw)
+    split.build(feed,'site')

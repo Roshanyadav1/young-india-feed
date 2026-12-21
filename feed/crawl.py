@@ -83,7 +83,7 @@ def read_index(c,read,reg,org,seed):
         posts.extend(js);news.extend(ns)
         if not district(seed):continue
         visited={url}
-        for _ in range(2):
+        for _ in range(10):
             nxt=next((d for d in candidates(c,url,soup,True) if d not in visited),None)
             if not nxt:break
             visited.add(nxt)
@@ -102,6 +102,6 @@ def trim(c,data):
     data['jobs']=[j for j in data['jobs'] if datetime.fromisoformat(j['end'])>now]
     cutoff=(now.date()-timedelta(days=90)).isoformat()
     data['updates']=[n for n in data['updates'] if
-        (not n['date'] and data['health'].get(n['source'])) or cutoff<=n['date']<=now.date().isoformat()][:1000]
-    if len(data['jobs'])>3000 or len(json.dumps(data,ensure_ascii=False))>1950000:
+        (not n['date'] and data['health'].get(n['source'])) or cutoff<=n['date']<=now.date().isoformat()][:20000]
+    if len(data['jobs'])>20000 or len(json.dumps(data,ensure_ascii=False))>24_000_000:
         raise ValueError('Feed exceeds client capacity')

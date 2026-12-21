@@ -119,7 +119,7 @@ def ads():
     urls=list(dict.fromkeys(re.findall(r'https://www\.upsc\.gov\.in/uploads/[^ "\\]+Engl[^ "\\]+\.pdf',raw,re.I)))
     if not urls: raise ValueError('no advertisement links')
     records=[];news=[]
-    for url in urls[:6]:
+    for url in urls[:40]:
         text=pdf(link(dest,url),100)
         title=re.search(r'ADVERTISEMENT NO\.\s*([\d/]+)',text,re.I)
         if not title: continue
@@ -226,7 +226,7 @@ def delhi():
             day=datetime.strptime(date[0],'%d-%m-%Y').date().isoformat()
             items.append(notice(7,a.parent.select_one('.tab-title').text,link(DL,a['href']),day))
     if not items: raise ValueError('no Delhi notices')
-    return [],items[:10]
+    return [],items[:100]
 
 def bihar():
     items=[]

@@ -93,7 +93,7 @@ def read(c,reg,org,url,soup=None):
                 if 'permanent resident of Assam' in text:j['extra']=j.get('extra','')+' Permanent residence in Assam required.'
             except Exception:pass
     elif code=='RJ':
-        for a in soup.select('a[href*="RecruitmentAdvertisements/"]')[:12]:
+        for a in soup.select('a[href*="RecruitmentAdvertisements/"]')[:100]:
             line=c.clean(a.parent.parent.get_text(' ',strip=True))
             try:day=datetime.strptime(line[:11],'%d %b %Y').date()
             except ValueError:continue
@@ -103,13 +103,13 @@ def read(c,reg,org,url,soup=None):
             if re.search('advt|advertisement|notification|exam|recruitment|answer key',a.text,re.I) and str(today.year) in a['href']:
                 add(a.text,a['href'])
     elif code=='UK':
-        for row in rows[:8]:
+        for row in rows[:100]:
             td=row.select('td')
             if len(td)>6 and row.a and dateval(td[4].text):
                 add('UKPSC recruitment notice · '+td[4].text.strip(),row.a['href'],dateval(td[4].text))
     else:
         if not rows:raise ValueError('missing notice table')
-        for row in rows[:8]:
+        for row in rows[:100]:
             td=row.select('td')
             if code=='CH':
                 if row.a and re.search(r'post|recruit|application|vacan',row.a.text,re.I):
@@ -128,7 +128,7 @@ def read(c,reg,org,url,soup=None):
                 if syllabus:add('Syllabus · '+title,syllabus['href'],day)
             elif code=='ML':add(title,a['href'],dateval(td[2].text))
             elif code=='AR' and str(today.year) in title:add(title,a['href'])
-    return posts,news[:12]
+    return posts,news[:100]
 
 def extend(c,data,last):
     seen={n['url'] for n in data['updates']}
