@@ -1,266 +1,268 @@
 {
-  "generated": "2026-12-21T10:04:09+05:30",
+  "generated": "2026-12-21T11:40:50+05:30",
   "health": {
-    "upsc": "2026-12-21T09:53:47+05:30",
-    "ads": "2026-12-21T09:53:47+05:30",
-    "kerala": "2026-12-21T09:53:47+05:30",
-    "delhi": "2026-12-21T09:53:47+05:30",
-    "bihar": "2026-12-21T09:53:47+05:30",
-    "banking": "2026-12-21T09:53:47+05:30",
-    "rcf": "2026-12-21T09:53:47+05:30",
+    "upsc": "2026-12-21T11:27:49+05:30",
+    "ads": "2026-12-21T11:27:49+05:30",
+    "kerala": "2026-12-21T11:27:49+05:30",
+    "delhi": "2026-12-21T11:27:49+05:30",
+    "bihar": "2026-12-21T11:27:49+05:30",
+    "banking": "2026-12-21T11:27:49+05:30",
+    "rcf": "2026-12-21T11:27:49+05:30",
     "rbi": null,
-    "region-AP-cc0a79a8": "2026-12-21T09:53:47+05:30",
-    "region-AP-cc557acc": "2026-12-21T09:53:47+05:30",
-    "region-AP-49fa4e0c": "2026-12-21T09:53:47+05:30",
-    "region-AP-f1e788a4": null,
-    "region-AR-2e2a777a": "2026-12-21T09:53:47+05:30",
-    "region-AR-56c65513": "2026-12-21T09:53:47+05:30",
-    "region-AP-e4e79b8a": null,
+    "ssc": null,
+    "rrb": null,
+    "region-AP-cc557acc": "2026-12-21T11:27:49+05:30",
+    "region-AP-f1e788a4": "2026-12-21T11:27:49+05:30",
+    "region-AP-49fa4e0c": "2026-12-21T11:27:49+05:30",
+    "region-AP-cc0a79a8": "2026-12-21T11:27:49+05:30",
+    "region-AR-2e2a777a": "2026-12-21T11:27:49+05:30",
+    "region-AR-56c65513": "2026-12-21T11:27:49+05:30",
+    "region-AP-02ff8fb2": "2026-12-21T11:27:49+05:30",
+    "region-AP-e4e79b8a": "2026-12-21T11:27:49+05:30",
+    "region-AP-2fcecd31": "2026-12-21T11:27:49+05:30",
+    "region-BR-0fab7c22": "2026-12-21T11:27:49+05:30",
+    "region-BR-7d3f0193": "2026-12-21T11:27:49+05:30",
+    "region-BR-397cc6ca": "2026-12-21T11:27:49+05:30",
     "region-AP-2e609457": null,
-    "region-BR-0fab7c22": "2026-12-21T09:53:47+05:30",
-    "region-BR-7d3f0193": "2026-12-21T09:53:47+05:30",
-    "region-BR-397cc6ca": "2026-12-21T09:53:47+05:30",
+    "region-BR-fa3e20c7": "2026-12-21T11:27:49+05:30",
+    "region-BR-e8692ae1": "2026-12-21T11:27:49+05:30",
+    "region-BR-6239718f": "2026-12-21T11:27:49+05:30",
+    "region-BR-878b033d": "2026-12-21T11:27:49+05:30",
+    "region-BR-19a16d5f": "2026-12-21T11:27:49+05:30",
     "region-AR-e848a1e0": null,
-    "region-AP-02ff8fb2": null,
-    "region-AP-2fcecd31": null,
-    "region-BR-e8692ae1": "2026-12-21T09:53:47+05:30",
-    "region-BR-fa3e20c7": "2026-12-21T09:53:47+05:30",
-    "region-BR-6239718f": "2026-12-21T09:53:47+05:30",
-    "region-BR-19a16d5f": "2026-12-21T09:53:47+05:30",
-    "region-BR-878b033d": "2026-12-21T09:53:47+05:30",
-    "region-BR-f7644c7e": "2026-12-21T09:53:47+05:30",
-    "region-BR-2739bf49": "2026-12-21T09:53:47+05:30",
-    "region-BR-16303a4e": "2026-12-21T09:53:47+05:30",
-    "region-BR-54609231": "2026-12-21T09:53:47+05:30",
-    "region-BR-eca2dd7d": "2026-12-21T09:53:47+05:30",
-    "region-BR-2ee96508": "2026-12-21T09:53:47+05:30",
-    "region-BR-1a42166a": "2026-12-21T09:53:47+05:30",
-    "region-CG-e94eff85": "2026-12-21T09:53:47+05:30",
-    "region-BR-cdd9a506": "2026-12-21T09:53:47+05:30",
-    "region-CG-5d523dcd": "2026-12-21T09:53:47+05:30",
-    "region-CG-2d24294d": "2026-12-21T09:53:47+05:30",
-    "region-CG-27c3c3a4": "2026-12-21T09:53:47+05:30",
-    "region-CG-1f306ffe": "2026-12-21T09:53:47+05:30",
-    "region-CG-24d751f5": "2026-12-21T09:53:47+05:30",
-    "region-CG-dc6a4e2d": "2026-12-21T09:53:47+05:30",
-    "region-CG-949e3803": "2026-12-21T09:53:47+05:30",
-    "region-CG-ffa28fe1": "2026-12-21T09:53:47+05:30",
-    "region-CG-418f0922": "2026-12-21T09:53:47+05:30",
-    "region-CG-f4eddf34": "2026-12-21T09:53:47+05:30",
-    "region-CG-b9a95e8c": "2026-12-21T09:53:47+05:30",
+    "region-BR-f7644c7e": "2026-12-21T11:27:49+05:30",
+    "region-BR-54609231": "2026-12-21T11:27:49+05:30",
+    "region-BR-16303a4e": "2026-12-21T11:27:49+05:30",
+    "region-BR-2739bf49": "2026-12-21T11:27:49+05:30",
+    "region-BR-eca2dd7d": "2026-12-21T11:27:49+05:30",
+    "region-BR-2ee96508": "2026-12-21T11:27:49+05:30",
+    "region-CG-e94eff85": "2026-12-21T11:27:49+05:30",
+    "region-BR-1a42166a": "2026-12-21T11:27:49+05:30",
+    "region-CG-27c3c3a4": "2026-12-21T11:27:49+05:30",
+    "region-BR-cdd9a506": "2026-12-21T11:27:49+05:30",
+    "region-CG-5d523dcd": "2026-12-21T11:27:49+05:30",
+    "region-CG-2d24294d": "2026-12-21T11:27:49+05:30",
+    "region-CG-1f306ffe": "2026-12-21T11:27:49+05:30",
+    "region-CG-24d751f5": "2026-12-21T11:27:49+05:30",
+    "region-CG-dc6a4e2d": "2026-12-21T11:27:49+05:30",
+    "region-CG-ffa28fe1": "2026-12-21T11:27:49+05:30",
+    "region-CG-f4eddf34": "2026-12-21T11:27:49+05:30",
+    "region-CG-418f0922": "2026-12-21T11:27:49+05:30",
+    "region-CG-949e3803": "2026-12-21T11:27:49+05:30",
+    "region-CG-b9a95e8c": "2026-12-21T11:27:49+05:30",
+    "region-GA-6333eed6": "2026-12-21T11:27:49+05:30",
     "region-AS-5b451b65": null,
-    "region-GJ-ca8ec4be": "2026-12-21T09:53:47+05:30",
-    "region-GA-6333eed6": "2026-12-21T09:53:47+05:30",
-    "region-GJ-bc8eb3d5": "2026-12-21T09:53:47+05:30",
-    "region-GJ-018d5d51": "2026-12-21T09:53:47+05:30",
-    "region-GJ-87a6dcd7": "2026-12-21T09:53:47+05:30",
-    "region-GJ-082cef32": "2026-12-21T09:53:47+05:30",
-    "region-GJ-4acb0676": "2026-12-21T09:53:47+05:30",
-    "region-GJ-0321ee12": "2026-12-21T09:53:47+05:30",
-    "region-GJ-7bd92128": "2026-12-21T09:53:47+05:30",
-    "region-GJ-47abc321": "2026-12-21T09:53:47+05:30",
-    "region-HR-333e811f": "2026-12-21T09:53:47+05:30",
-    "region-HR-5356c889": "2026-12-21T09:53:47+05:30",
-    "region-HP-0535f9c8": "2026-12-21T09:53:47+05:30",
-    "region-HP-1244e9d2": "2026-12-21T09:53:47+05:30",
-    "region-HP-3c606c58": "2026-12-21T09:53:47+05:30",
-    "region-JH-7a1daac1": "2026-12-21T09:53:47+05:30",
-    "region-JH-c0f884a4": "2026-12-21T09:53:47+05:30",
-    "region-JH-a41fc230": "2026-12-21T09:53:47+05:30",
-    "region-JH-ce8c3a6c": "2026-12-21T09:53:47+05:30",
-    "region-JH-18420832": "2026-12-21T09:53:47+05:30",
-    "region-JH-597c2f08": "2026-12-21T09:53:47+05:30",
-    "region-JH-ac1ec7fc": "2026-12-21T09:53:47+05:30",
-    "region-JH-474ebee5": "2026-12-21T09:53:47+05:30",
-    "region-JH-23c181ce": "2026-12-21T09:53:47+05:30",
-    "region-JH-415bfd95": "2026-12-21T09:53:47+05:30",
-    "region-JH-0c814a37": "2026-12-21T09:53:47+05:30",
-    "region-JH-2bd33db7": "2026-12-21T09:53:47+05:30",
-    "region-JH-6c76e97e": "2026-12-21T09:53:47+05:30",
-    "region-JH-5ee36958": "2026-12-21T09:53:47+05:30",
-    "region-JH-91b55409": "2026-12-21T09:53:47+05:30",
-    "region-JH-e172f7d5": "2026-12-21T09:53:47+05:30",
-    "region-KA-ac3a877e": "2026-12-21T09:53:47+05:30",
-    "region-KA-61266ad5": "2026-12-21T09:53:47+05:30",
-    "region-KA-13972118": "2026-12-21T09:53:47+05:30",
-    "region-KA-1569b4bc": "2026-12-21T09:53:47+05:30",
-    "region-KA-8df16aa8": "2026-12-21T09:53:47+05:30",
-    "region-KA-0be6b838": "2026-12-21T09:53:47+05:30",
-    "region-KA-f31bc2ef": "2026-12-21T09:53:47+05:30",
-    "region-KA-4431184f": "2026-12-21T09:53:47+05:30",
-    "region-KA-d745ed6e": "2026-12-21T09:53:47+05:30",
-    "region-KA-b3975b4e": "2026-12-21T09:53:47+05:30",
-    "region-KL-de1ffe6b": "2026-12-21T09:53:47+05:30",
-    "region-KL-253b9f81": "2026-12-21T09:53:47+05:30",
-    "region-KL-df39967c": "2026-12-21T09:53:47+05:30",
-    "region-KL-c7f636d6": "2026-12-21T09:53:47+05:30",
-    "region-KL-136d5c2c": "2026-12-21T09:53:47+05:30",
-    "region-KL-4c019981": "2026-12-21T09:53:47+05:30",
-    "region-KL-43c94070": "2026-12-21T09:53:47+05:30",
-    "region-KL-ebf902f7": "2026-12-21T09:53:47+05:30",
-    "region-KL-61e6fdfa": "2026-12-21T09:53:47+05:30",
-    "region-MP-b5e60f40": "2026-12-21T09:53:47+05:30",
-    "region-MP-d998606e": "2026-12-21T09:53:47+05:30",
-    "region-MP-b909e691": "2026-12-21T09:53:47+05:30",
-    "region-MP-315855a8": "2026-12-21T09:53:47+05:30",
-    "region-MP-ef1d39ea": "2026-12-21T09:53:47+05:30",
-    "region-MP-f6da7fea": "2026-12-21T09:53:47+05:30",
-    "region-MP-a5d24c28": "2026-12-21T09:53:47+05:30",
-    "region-MP-f871de40": "2026-12-21T09:53:47+05:30",
-    "region-MP-0e24348e": "2026-12-21T09:53:47+05:30",
-    "region-MP-37c0de82": "2026-12-21T09:53:47+05:30",
-    "region-MP-22d2c4dd": "2026-12-21T09:53:47+05:30",
-    "region-MP-18c63f19": "2026-12-21T09:53:47+05:30",
-    "region-MP-2e4f26bb": "2026-12-21T09:53:47+05:30",
-    "region-MP-fee4ff2f": "2026-12-21T09:53:47+05:30",
-    "region-MP-2024c71d": "2026-12-21T09:53:47+05:30",
-    "region-MH-d50692c0": "2026-12-21T09:53:47+05:30",
-    "region-MH-b3d10cf6": "2026-12-21T09:53:47+05:30",
-    "region-MH-1dbfd968": "2026-12-21T09:53:47+05:30",
-    "region-MH-a0989806": "2026-12-21T09:53:47+05:30",
-    "region-MH-be4cb69b": "2026-12-21T09:53:47+05:30",
-    "region-MH-5b11db2f": "2026-12-21T09:53:47+05:30",
-    "region-MH-a0901080": "2026-12-21T09:53:47+05:30",
-    "region-MH-1679d58b": "2026-12-21T09:53:47+05:30",
-    "region-MH-e30757d0": "2026-12-21T09:53:47+05:30",
-    "region-MH-eea9e083": "2026-12-21T09:53:47+05:30",
-    "region-MH-bbac3591": "2026-12-21T09:53:47+05:30",
-    "region-MH-1c001045": "2026-12-21T09:53:47+05:30",
-    "region-MH-687a7533": "2026-12-21T09:53:47+05:30",
-    "region-MH-f6efad3f": "2026-12-21T09:53:47+05:30",
-    "region-MH-fdfd2c2d": "2026-12-21T09:53:47+05:30",
-    "region-MH-0020f6fb": "2026-12-21T09:53:47+05:30",
-    "region-MH-fe75f6e3": "2026-12-21T09:53:47+05:30",
-    "region-MH-8abbbb5e": "2026-12-21T09:53:47+05:30",
-    "region-MH-471f9021": "2026-12-21T09:53:47+05:30",
-    "region-MN-e30d02b0": "2026-12-21T09:53:47+05:30",
-    "region-ML-038a51f4": "2026-12-21T09:53:47+05:30",
-    "region-MZ-adf0db5b": "2026-12-21T09:53:47+05:30",
-    "region-NL-55a8f4fc": "2026-12-21T09:53:47+05:30",
-    "region-NL-d276d267": "2026-12-21T09:53:47+05:30",
-    "region-OD-5cc38e23": "2026-12-21T09:53:47+05:30",
-    "region-OD-77d54e95": "2026-12-21T09:53:47+05:30",
-    "region-OD-70d24466": "2026-12-21T09:53:47+05:30",
-    "region-OD-ab54773a": "2026-12-21T09:53:47+05:30",
-    "region-OD-720a0956": "2026-12-21T09:53:47+05:30",
-    "region-PB-e988123e": "2026-12-21T09:53:47+05:30",
-    "region-OD-78cc3073": "2026-12-21T09:53:47+05:30",
-    "region-OD-c5a030c1": "2026-12-21T09:53:47+05:30",
-    "region-OD-3676e994": "2026-12-21T09:53:47+05:30",
-    "region-PB-3ce77339": "2026-12-21T09:53:47+05:30",
-    "region-PB-4115818e": "2026-12-21T09:53:47+05:30",
-    "region-PB-2e330624": "2026-12-21T09:53:47+05:30",
-    "region-PB-fe574d35": "2026-12-21T09:53:47+05:30",
-    "region-PB-4485ee6b": "2026-12-21T09:53:47+05:30",
-    "region-PB-974ee3fe": "2026-12-21T09:53:47+05:30",
-    "region-ML-bd014d85": null,
-    "region-SK-05ef85a8": "2026-12-21T09:53:47+05:30",
-    "region-TN-7bbcc279": "2026-12-21T09:53:47+05:30",
-    "region-TN-924c26e3": "2026-12-21T09:53:47+05:30",
-    "region-TN-2bf82af4": "2026-12-21T09:53:47+05:30",
-    "region-TN-d116e800": "2026-12-21T09:53:47+05:30",
-    "region-TN-4dabfd67": "2026-12-21T09:53:47+05:30",
-    "region-TN-3b9519f6": "2026-12-21T09:53:47+05:30",
-    "region-TN-b6845aab": "2026-12-21T09:53:47+05:30",
-    "region-TN-f7cc7307": "2026-12-21T09:53:47+05:30",
-    "region-TN-263bbc5f": "2026-12-21T09:53:47+05:30",
-    "region-TN-12a16ec3": "2026-12-21T09:53:47+05:30",
-    "region-TN-64f06c83": "2026-12-21T09:53:47+05:30",
-    "region-TN-46c44f97": "2026-12-21T09:53:47+05:30",
-    "region-TN-e9a56a1c": "2026-12-21T09:53:47+05:30",
-    "region-TN-3454bc40": "2026-12-21T09:53:47+05:30",
-    "region-TN-0a6ecd9a": "2026-12-21T09:53:47+05:30",
+    "region-GJ-ca8ec4be": "2026-12-21T11:27:49+05:30",
+    "region-GJ-018d5d51": "2026-12-21T11:27:49+05:30",
+    "region-GJ-bc8eb3d5": "2026-12-21T11:27:49+05:30",
+    "region-GJ-082cef32": "2026-12-21T11:27:49+05:30",
+    "region-GJ-87a6dcd7": "2026-12-21T11:27:49+05:30",
+    "region-GJ-0321ee12": "2026-12-21T11:27:49+05:30",
+    "region-GJ-7bd92128": "2026-12-21T11:27:49+05:30",
+    "region-GJ-4acb0676": "2026-12-21T11:27:49+05:30",
+    "region-GJ-47abc321": "2026-12-21T11:27:49+05:30",
+    "region-HR-333e811f": "2026-12-21T11:27:49+05:30",
+    "region-HR-5356c889": "2026-12-21T11:27:49+05:30",
+    "region-HP-0535f9c8": "2026-12-21T11:27:49+05:30",
+    "region-HP-1244e9d2": "2026-12-21T11:27:49+05:30",
+    "region-HP-3c606c58": "2026-12-21T11:27:49+05:30",
+    "region-JH-c0f884a4": "2026-12-21T11:27:49+05:30",
+    "region-JH-7a1daac1": "2026-12-21T11:27:49+05:30",
+    "region-JH-a41fc230": "2026-12-21T11:27:49+05:30",
+    "region-JH-ce8c3a6c": "2026-12-21T11:27:49+05:30",
+    "region-JH-597c2f08": "2026-12-21T11:27:49+05:30",
+    "region-JH-18420832": "2026-12-21T11:27:49+05:30",
+    "region-JH-ac1ec7fc": "2026-12-21T11:27:49+05:30",
+    "region-JH-474ebee5": "2026-12-21T11:27:49+05:30",
+    "region-JH-23c181ce": "2026-12-21T11:27:49+05:30",
+    "region-JH-415bfd95": "2026-12-21T11:27:49+05:30",
+    "region-JH-0c814a37": "2026-12-21T11:27:49+05:30",
+    "region-JH-2bd33db7": "2026-12-21T11:27:49+05:30",
+    "region-JH-5ee36958": "2026-12-21T11:27:49+05:30",
+    "region-JH-6c76e97e": "2026-12-21T11:27:49+05:30",
+    "region-JH-91b55409": "2026-12-21T11:27:49+05:30",
+    "region-KA-ac3a877e": "2026-12-21T11:27:49+05:30",
+    "region-JH-e172f7d5": "2026-12-21T11:27:49+05:30",
+    "region-KA-61266ad5": "2026-12-21T11:27:49+05:30",
+    "region-KA-13972118": "2026-12-21T11:27:49+05:30",
+    "region-KA-1569b4bc": "2026-12-21T11:27:49+05:30",
+    "region-KA-8df16aa8": "2026-12-21T11:27:49+05:30",
+    "region-KA-f31bc2ef": "2026-12-21T11:27:49+05:30",
+    "region-KA-0be6b838": "2026-12-21T11:27:49+05:30",
+    "region-KA-4431184f": "2026-12-21T11:27:49+05:30",
+    "region-KA-d745ed6e": "2026-12-21T11:27:49+05:30",
+    "region-KA-b3975b4e": "2026-12-21T11:27:49+05:30",
+    "region-KL-de1ffe6b": "2026-12-21T11:27:49+05:30",
+    "region-KL-df39967c": "2026-12-21T11:27:49+05:30",
+    "region-KL-253b9f81": "2026-12-21T11:27:49+05:30",
+    "region-KL-c7f636d6": "2026-12-21T11:27:49+05:30",
+    "region-KL-136d5c2c": "2026-12-21T11:27:49+05:30",
+    "region-KL-43c94070": "2026-12-21T11:27:49+05:30",
+    "region-KL-4c019981": "2026-12-21T11:27:49+05:30",
+    "region-KL-ebf902f7": "2026-12-21T11:27:49+05:30",
+    "region-MP-b5e60f40": "2026-12-21T11:27:49+05:30",
+    "region-MP-b909e691": "2026-12-21T11:27:49+05:30",
+    "region-MP-d998606e": "2026-12-21T11:27:49+05:30",
+    "region-MP-315855a8": "2026-12-21T11:27:49+05:30",
+    "region-KL-61e6fdfa": "2026-12-21T11:27:49+05:30",
+    "region-MP-ef1d39ea": "2026-12-21T11:27:49+05:30",
+    "region-MP-f6da7fea": "2026-12-21T11:27:49+05:30",
+    "region-MP-a5d24c28": "2026-12-21T11:27:49+05:30",
+    "region-MP-f871de40": "2026-12-21T11:27:49+05:30",
+    "region-MP-0e24348e": "2026-12-21T11:27:49+05:30",
+    "region-MP-22d2c4dd": "2026-12-21T11:27:49+05:30",
+    "region-MP-37c0de82": "2026-12-21T11:27:49+05:30",
+    "region-MP-18c63f19": "2026-12-21T11:27:49+05:30",
+    "region-MP-2e4f26bb": "2026-12-21T11:27:49+05:30",
+    "region-MP-fee4ff2f": "2026-12-21T11:27:49+05:30",
+    "region-MH-d50692c0": "2026-12-21T11:27:49+05:30",
+    "region-MP-2024c71d": "2026-12-21T11:27:49+05:30",
+    "region-MH-b3d10cf6": "2026-12-21T11:27:49+05:30",
+    "region-MH-a0989806": "2026-12-21T11:27:49+05:30",
+    "region-MH-1dbfd968": "2026-12-21T11:27:49+05:30",
+    "region-MH-be4cb69b": "2026-12-21T11:27:49+05:30",
+    "region-MH-5b11db2f": "2026-12-21T11:27:49+05:30",
+    "region-MH-e30757d0": "2026-12-21T11:27:49+05:30",
+    "region-MH-a0901080": "2026-12-21T11:27:49+05:30",
+    "region-MH-1679d58b": "2026-12-21T11:27:49+05:30",
+    "region-MH-bbac3591": "2026-12-21T11:27:49+05:30",
+    "region-MH-f6efad3f": "2026-12-21T11:27:49+05:30",
+    "region-MH-eea9e083": "2026-12-21T11:27:49+05:30",
+    "region-MH-1c001045": "2026-12-21T11:27:49+05:30",
+    "region-MH-687a7533": "2026-12-21T11:27:49+05:30",
+    "region-MH-fdfd2c2d": "2026-12-21T11:27:49+05:30",
+    "region-MH-0020f6fb": "2026-12-21T11:27:49+05:30",
+    "region-MH-fe75f6e3": "2026-12-21T11:27:49+05:30",
+    "region-MH-8abbbb5e": "2026-12-21T11:27:49+05:30",
+    "region-MH-471f9021": "2026-12-21T11:27:49+05:30",
+    "region-MN-e30d02b0": "2026-12-21T11:27:49+05:30",
+    "region-ML-bd014d85": "2026-12-21T11:27:49+05:30",
+    "region-ML-038a51f4": "2026-12-21T11:27:49+05:30",
+    "region-MZ-adf0db5b": "2026-12-21T11:27:49+05:30",
+    "region-NL-55a8f4fc": "2026-12-21T11:27:49+05:30",
+    "region-NL-d276d267": "2026-12-21T11:27:49+05:30",
+    "region-OD-5cc38e23": "2026-12-21T11:27:49+05:30",
+    "region-OD-77d54e95": "2026-12-21T11:27:49+05:30",
+    "region-OD-ab54773a": "2026-12-21T11:27:49+05:30",
+    "region-OD-70d24466": "2026-12-21T11:27:49+05:30",
+    "region-OD-720a0956": "2026-12-21T11:27:49+05:30",
+    "region-OD-78cc3073": "2026-12-21T11:27:49+05:30",
+    "region-PB-3ce77339": "2026-12-21T11:27:49+05:30",
+    "region-OD-c5a030c1": "2026-12-21T11:27:49+05:30",
+    "region-PB-2e330624": "2026-12-21T11:27:49+05:30",
+    "region-PB-4115818e": "2026-12-21T11:27:49+05:30",
+    "region-PB-fe574d35": "2026-12-21T11:27:49+05:30",
+    "region-PB-e988123e": "2026-12-21T11:27:49+05:30",
+    "region-PB-4485ee6b": "2026-12-21T11:27:49+05:30",
+    "region-PB-974ee3fe": "2026-12-21T11:27:49+05:30",
+    "region-SK-05ef85a8": "2026-12-21T11:27:49+05:30",
+    "region-TN-924c26e3": "2026-12-21T11:27:49+05:30",
+    "region-TN-7bbcc279": "2026-12-21T11:27:49+05:30",
+    "region-TN-2bf82af4": "2026-12-21T11:27:49+05:30",
+    "region-TN-d116e800": "2026-12-21T11:27:49+05:30",
+    "region-TN-b6845aab": "2026-12-21T11:27:49+05:30",
+    "region-TN-4dabfd67": "2026-12-21T11:27:49+05:30",
+    "region-TN-3b9519f6": "2026-12-21T11:27:49+05:30",
+    "region-OD-3676e994": "2026-12-21T11:27:49+05:30",
+    "region-TN-f7cc7307": "2026-12-21T11:27:49+05:30",
+    "region-TN-263bbc5f": "2026-12-21T11:27:49+05:30",
     "region-RJ-2998ae43": null,
-    "region-TN-0a18258f": "2026-12-21T09:53:47+05:30",
-    "region-TN-3f9fa370": "2026-12-21T09:53:47+05:30",
+    "region-TN-64f06c83": "2026-12-21T11:27:49+05:30",
+    "region-TN-12a16ec3": "2026-12-21T11:27:49+05:30",
     "region-SK-73a0f4b1": null,
-    "region-TN-5312680a": "2026-12-21T09:53:47+05:30",
-    "region-TN-da72ffd1": "2026-12-21T09:53:47+05:30",
-    "region-TN-97fa5000": "2026-12-21T09:53:47+05:30",
-    "region-TN-b74ed66d": "2026-12-21T09:53:47+05:30",
-    "region-TN-14a5d387": "2026-12-21T09:53:47+05:30",
-    "region-TN-4672a663": "2026-12-21T09:53:47+05:30",
-    "region-TN-893bdeb1": "2026-12-21T09:53:47+05:30",
-    "region-TN-3554f926": "2026-12-21T09:53:47+05:30",
-    "region-TN-5b0e53bd": "2026-12-21T09:53:47+05:30",
-    "region-TN-349df4d5": "2026-12-21T09:53:47+05:30",
-    "region-TN-eacc5ffd": "2026-12-21T09:53:47+05:30",
-    "region-TN-65de009b": "2026-12-21T09:53:47+05:30",
-    "region-TN-63bee49f": "2026-12-21T09:53:47+05:30",
-    "region-TN-01ac7e5d": "2026-12-21T09:53:47+05:30",
-    "region-TN-a0e11f06": "2026-12-21T09:53:47+05:30",
-    "region-TS-ee9fe857": "2026-12-21T09:53:47+05:30",
-    "region-TS-76eb4bf4": "2026-12-21T09:53:47+05:30",
-    "region-TS-44f87456": "2026-12-21T09:53:47+05:30",
-    "region-TS-49c4fb4b": "2026-12-21T09:53:47+05:30",
-    "region-TS-066ac614": "2026-12-21T09:53:47+05:30",
-    "region-TS-010e0ef4": "2026-12-21T09:53:47+05:30",
-    "region-TS-09b6a71b": "2026-12-21T09:53:47+05:30",
-    "region-TS-542b8fb8": "2026-12-21T09:53:47+05:30",
-    "region-TS-2cc1c4ee": "2026-12-21T09:53:47+05:30",
-    "region-TR-b75f017c": "2026-12-21T09:53:47+05:30",
-    "region-TS-d2fe4bb6": "2026-12-21T09:53:47+05:30",
-    "region-TR-ecdf7277": "2026-12-21T09:53:47+05:30",
-    "region-UP-8468d214": "2026-12-21T09:53:47+05:30",
-    "region-UP-2973d08e": "2026-12-21T09:53:47+05:30",
-    "region-UP-2a52b9d7": "2026-12-21T09:53:47+05:30",
-    "region-UP-f5034840": "2026-12-21T09:53:47+05:30",
-    "region-UP-f2ddfc38": "2026-12-21T09:53:47+05:30",
-    "region-UP-38c51455": "2026-12-21T09:53:47+05:30",
-    "region-UP-e526c4f7": "2026-12-21T09:53:47+05:30",
-    "region-UP-42cb9032": "2026-12-21T09:53:47+05:30",
-    "region-UP-50434b40": "2026-12-21T09:53:47+05:30",
-    "region-UP-3eec15d3": "2026-12-21T09:53:47+05:30",
-    "region-UP-2bcce81e": "2026-12-21T09:53:47+05:30",
-    "region-UP-dbc9fb40": "2026-12-21T09:53:47+05:30",
-    "region-UP-545e9d59": "2026-12-21T09:53:47+05:30",
-    "region-UP-1c8fd0d0": "2026-12-21T09:53:47+05:30",
-    "region-UK-9c3dcc68": "2026-12-21T09:53:47+05:30",
-    "region-UK-7524dfe1": "2026-12-21T09:53:47+05:30",
-    "region-UK-60729e10": "2026-12-21T09:53:47+05:30",
-    "region-UK-a58bceb9": "2026-12-21T09:53:47+05:30",
-    "region-UK-3ad78339": "2026-12-21T09:53:47+05:30",
-    "region-UK-d2639a8c": "2026-12-21T09:53:47+05:30",
+    "region-TN-46c44f97": "2026-12-21T11:27:49+05:30",
+    "region-TN-e9a56a1c": "2026-12-21T11:27:49+05:30",
+    "region-TN-3454bc40": "2026-12-21T11:27:49+05:30",
+    "region-TN-0a6ecd9a": "2026-12-21T11:27:49+05:30",
+    "region-TN-3f9fa370": "2026-12-21T11:27:49+05:30",
+    "region-TN-0a18258f": "2026-12-21T11:27:49+05:30",
+    "region-TN-da72ffd1": "2026-12-21T11:27:49+05:30",
+    "region-TN-5312680a": "2026-12-21T11:27:49+05:30",
+    "region-TN-b74ed66d": "2026-12-21T11:27:49+05:30",
+    "region-TN-97fa5000": "2026-12-21T11:27:49+05:30",
+    "region-TN-14a5d387": "2026-12-21T11:27:49+05:30",
+    "region-TN-4672a663": "2026-12-21T11:27:49+05:30",
+    "region-TN-893bdeb1": "2026-12-21T11:27:49+05:30",
+    "region-TN-3554f926": "2026-12-21T11:27:49+05:30",
+    "region-TN-349df4d5": "2026-12-21T11:27:49+05:30",
+    "region-TN-eacc5ffd": "2026-12-21T11:27:49+05:30",
+    "region-TN-5b0e53bd": "2026-12-21T11:27:49+05:30",
+    "region-TN-65de009b": "2026-12-21T11:27:49+05:30",
+    "region-TN-63bee49f": "2026-12-21T11:27:49+05:30",
+    "region-TN-01ac7e5d": "2026-12-21T11:27:49+05:30",
+    "region-TN-a0e11f06": "2026-12-21T11:27:49+05:30",
+    "region-TS-44f87456": null,
+    "region-TS-76eb4bf4": null,
+    "region-TS-ee9fe857": null,
+    "region-TS-49c4fb4b": null,
+    "region-TS-010e0ef4": null,
+    "region-TS-066ac614": null,
+    "region-TR-b75f017c": "2026-12-21T11:27:49+05:30",
+    "region-TR-ecdf7277": "2026-12-21T11:27:49+05:30",
+    "region-UP-8468d214": "2026-12-21T11:27:49+05:30",
+    "region-UP-2973d08e": "2026-12-21T11:27:49+05:30",
+    "region-UP-2a52b9d7": "2026-12-21T11:27:49+05:30",
+    "region-UP-f5034840": "2026-12-21T11:27:49+05:30",
     "region-TR-3fff1f26": null,
-    "region-UK-092e7bf2": "2026-12-21T09:53:47+05:30",
-    "region-WB-9c6b3e1e": "2026-12-21T09:53:47+05:30",
-    "region-UK-431db590": "2026-12-21T09:53:47+05:30",
-    "region-WB-28eb35bf": "2026-12-21T09:53:47+05:30",
-    "region-UK-0151eadd": "2026-12-21T09:53:47+05:30",
-    "region-WB-5503d494": "2026-12-21T09:53:47+05:30",
-    "region-WB-49522615": "2026-12-21T09:53:47+05:30",
-    "region-WB-72704dac": "2026-12-21T09:53:47+05:30",
-    "region-WB-5dd838de": "2026-12-21T09:53:47+05:30",
-    "region-WB-fc5f18d3": "2026-12-21T09:53:47+05:30",
-    "region-WB-22439ac9": "2026-12-21T09:53:47+05:30",
-    "region-WB-7da008eb": "2026-12-21T09:53:47+05:30",
-    "region-WB-99666e1e": "2026-12-21T09:53:47+05:30",
-    "region-WB-e6f8f42b": "2026-12-21T09:53:47+05:30",
-    "region-WB-c1488395": "2026-12-21T09:53:47+05:30",
+    "region-UP-f2ddfc38": "2026-12-21T11:27:49+05:30",
+    "region-UP-38c51455": "2026-12-21T11:27:49+05:30",
+    "region-UP-e526c4f7": "2026-12-21T11:27:49+05:30",
+    "region-UP-42cb9032": "2026-12-21T11:27:49+05:30",
+    "region-UP-3eec15d3": "2026-12-21T11:27:49+05:30",
+    "region-TS-09b6a71b": null,
+    "region-TS-d2fe4bb6": null,
+    "region-TS-2cc1c4ee": null,
+    "region-TS-542b8fb8": null,
+    "region-UP-50434b40": "2026-12-21T11:27:49+05:30",
+    "region-UP-2bcce81e": "2026-12-21T11:27:49+05:30",
+    "region-UP-dbc9fb40": "2026-12-21T11:27:49+05:30",
+    "region-UP-1c8fd0d0": "2026-12-21T11:27:49+05:30",
+    "region-UK-9c3dcc68": "2026-12-21T11:27:49+05:30",
+    "region-UK-60729e10": "2026-12-21T11:27:49+05:30",
+    "region-UP-545e9d59": "2026-12-21T11:27:49+05:30",
+    "region-UK-a58bceb9": "2026-12-21T11:27:49+05:30",
+    "region-UK-7524dfe1": "2026-12-21T11:27:49+05:30",
+    "region-UK-3ad78339": "2026-12-21T11:27:49+05:30",
+    "region-UK-d2639a8c": "2026-12-21T11:27:49+05:30",
+    "region-UK-092e7bf2": "2026-12-21T11:27:49+05:30",
+    "region-WB-9c6b3e1e": "2026-12-21T11:27:49+05:30",
+    "region-UK-0151eadd": "2026-12-21T11:27:49+05:30",
+    "region-UK-431db590": "2026-12-21T11:27:49+05:30",
+    "region-WB-5503d494": "2026-12-21T11:27:49+05:30",
+    "region-WB-72704dac": "2026-12-21T11:27:49+05:30",
+    "region-WB-49522615": "2026-12-21T11:27:49+05:30",
+    "region-WB-fc5f18d3": "2026-12-21T11:27:49+05:30",
+    "region-WB-28eb35bf": "2026-12-21T11:27:49+05:30",
+    "region-WB-5dd838de": "2026-12-21T11:27:49+05:30",
+    "region-WB-99666e1e": "2026-12-21T11:27:49+05:30",
+    "region-WB-22439ac9": "2026-12-21T11:27:49+05:30",
+    "region-WB-e6f8f42b": "2026-12-21T11:27:49+05:30",
+    "region-WB-7da008eb": "2026-12-21T11:27:49+05:30",
+    "region-WB-c1488395": "2026-12-21T11:27:49+05:30",
+    "region-WB-bff3c555": "2026-12-21T11:27:49+05:30",
     "region-UK-11221138": null,
-    "region-WB-bff3c555": "2026-12-21T09:53:47+05:30",
-    "region-WB-3b8484e4": "2026-12-21T09:53:47+05:30",
-    "region-AN-e99020a2": "2026-12-21T09:53:47+05:30",
-    "region-CH-f792d892": "2026-12-21T09:53:47+05:30",
-    "region-DN-71a41257": "2026-12-21T09:53:47+05:30",
-    "region-CH-e1fcd362": "2026-12-21T09:53:47+05:30",
-    "region-DL-76fdba45": "2026-12-21T09:53:47+05:30",
-    "region-DL-9be23d89": "2026-12-21T09:53:47+05:30",
-    "region-JK-76144818": "2026-12-21T09:53:47+05:30",
-    "region-JK-828c0606": "2026-12-21T09:53:47+05:30",
-    "region-JK-ba8bfc48": "2026-12-21T09:53:47+05:30",
-    "region-JK-8c568fbe": "2026-12-21T09:53:47+05:30",
-    "region-JK-e949677e": "2026-12-21T09:53:47+05:30",
-    "region-JK-6c522aa1": "2026-12-21T09:53:47+05:30",
-    "region-LA-0dac5711": "2026-12-21T09:53:47+05:30",
-    "region-PY-556bd97a": "2026-12-21T09:53:47+05:30",
-    "region-LD-0a038e8e": "2026-12-21T09:53:47+05:30",
-    "region-LA-5bce16e6": "2026-12-21T09:53:47+05:30",
-    "region-PY-29d611a3": "2026-12-21T09:53:47+05:30"
+    "region-WB-3b8484e4": "2026-12-21T11:27:49+05:30",
+    "region-AN-e99020a2": "2026-12-21T11:27:49+05:30",
+    "region-CH-f792d892": "2026-12-21T11:27:49+05:30",
+    "region-DL-9be23d89": "2026-12-21T11:27:49+05:30",
+    "region-DN-71a41257": "2026-12-21T11:27:49+05:30",
+    "region-CH-e1fcd362": "2026-12-21T11:27:49+05:30",
+    "region-DL-76fdba45": "2026-12-21T11:27:49+05:30",
+    "region-JK-76144818": "2026-12-21T11:27:49+05:30",
+    "region-JK-828c0606": "2026-12-21T11:27:49+05:30",
+    "region-JK-ba8bfc48": "2026-12-21T11:27:49+05:30",
+    "region-JK-e949677e": "2026-12-21T11:27:49+05:30",
+    "region-JK-8c568fbe": "2026-12-21T11:27:49+05:30",
+    "region-JK-6c522aa1": "2026-12-21T11:27:49+05:30",
+    "region-LA-0dac5711": "2026-12-21T11:27:49+05:30",
+    "region-LA-5bce16e6": "2026-12-21T11:27:49+05:30",
+    "region-LD-0a038e8e": "2026-12-21T11:27:49+05:30",
+    "region-PY-556bd97a": "2026-12-21T11:27:49+05:30",
+    "region-PY-29d611a3": "2026-12-21T11:27:49+05:30"
   },
   "documents": {
     "total": 135,
-    "scans": 455,
+    "scans": 461,
     "incomplete": 6,
     "withEvidence": 57
   },
@@ -313,7 +315,7 @@
       "source": "region-AS-5b451b65"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "4767030d91fa8d2a51",
       "title": "District Programme Department, ICDS, Bhagalpur: Advertisement for contractual recruitment to vacant positions at the One Stop Centre",
       "org": 14,
@@ -342,7 +344,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "4da49d715ced651e30",
       "title": "Notice regarding the recruitment of personnel for vacant positions at the One-Stop Centre, Araria, under the ‘Mission Shakti’ scheme – Women and Child Development Corporation, Araria",
       "org": 14,
@@ -371,7 +373,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9f06cba6dfbb7f1aa3",
       "title": "Notice regarding recruitment for the positions of Acharya (Instructor), Administrative Officer, and Accountant at the Mithila Art Institute, Madhubani, on a contractual basis.",
       "org": 14,
@@ -391,7 +393,7 @@
       "source": "region-BR-eca2dd7d"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "be6a5492d807f6ebd4",
       "title": "Department of Women and Child Development",
       "org": 14,
@@ -420,7 +422,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "157016ee583a33a8bd",
       "title": "Advertisement for a Music Instructor at a PM SHRI School. District Project Office, Samagra Shiksha, District-Mahasamund.",
       "org": 15,
@@ -449,7 +451,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "352a67ce8c10eb4148",
       "title": "Advertisement for the recruitment of Managers for the Prathamik vanopaj Cooperative Societies (Limited) of Achhota, Gedra, and Gattasilli – Office of the District vanopaj Cooperative Union (Limited), Dhamtari Forest Division (Chhattisgarh).",
       "org": 15,
@@ -469,7 +471,7 @@
       "source": "region-CG-ffa28fe1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "570b8af9890d6ea63c",
       "title": "Advertisement for Contractual Recruitment to 01 Vacant Post of Assistant-cum-Data Entry Operator in the Juvenile Justice Board under the Mission Vatsalya Scheme.",
       "org": 15,
@@ -497,7 +499,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "70386cef836228bfb7",
       "title": "Publication of an advertisement for the recruitment of a Manager vacant position at the Primary Minor Forest Produce Cooperative Societies in Tendukona and Bhithidih.",
       "org": 15,
@@ -518,7 +520,7 @@
       "source": "region-CG-949e3803"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8398ca178d09b12e3e",
       "title": "Advertisement for Contractual Recruitment to 01 Vacant Post of Case Worker under the Child Helpline Unit in District Sukma under the Mission Vatsalya Scheme.",
       "org": 15,
@@ -546,7 +548,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "c23865388b706b9046",
       "title": "Advertisement for the contractual recruitment of human resources at the district level under the National Health Mission (2 posts for Senior Treatment Supervisor (STS) — 1 for Scheduled Tribe, 1 unreserved)",
       "org": 15,
@@ -575,7 +577,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d0cf0105af4de62dc4",
       "title": "Advertisement for the positions of 01 Physiotherapist and 01 Speech Therapist at the District Resource Centre. District Project Office, Samagra Shiksha, District-Mahasamund.",
       "org": 15,
@@ -604,7 +606,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d2cb58e4b9ecada9d6",
       "title": "Advertisement for the recruitment of a Financial Literacy and Coordination Specialist under Mission Shakti",
       "org": 15,
@@ -632,7 +634,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "f4d67e06ec94a9ad0b",
       "title": "Advertisement for Part-time Yoga Instructors/Sports Teachers/Trainers for PM SHRI Schools.District Project Office, Samagra Shiksha, District-Mahasamund.",
       "org": 15,
@@ -661,7 +663,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "37b26a59244c8fdb2e",
       "title": "Namo Hospital, Daman: To fill up the post of the Medical Officer on Short Term Contract Basis at Namo Hospital, Daman",
       "org": 41,
@@ -689,7 +691,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "44a4f731a1957b242f",
       "title": "Department of Tourism, DNH & DD : APPLICATIONS INVITED FOR THE POST OF MANAGER ON CONTRACT BASIS – SOCIETY FOR PROMOTION OF TOURISM, ART AND CULTURE (SPOTAC), DNH & DD",
       "org": 41,
@@ -717,7 +719,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "fb8419a9fb7d9f3cc7",
       "title": "Primary and upper primary teachers · Samagra Shiksha|प्राथमिक और उच्च प्राथमिक शिक्षक · समग्र शिक्षा",
       "org": 41,
@@ -739,7 +741,7 @@
       "paperForm": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261208338484894.pdf#page=4"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "0261a9bd33a9836885",
       "title": "Advertisement for Additional Public Prosecutor",
       "org": 17,
@@ -767,7 +769,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "641617055d94e98c64",
       "title": "Advertisement for filling up of new posts of 15 (fifteen) Additional Public Prosecutors in Ahmedabad (Rural) District.",
       "org": 17,
@@ -795,7 +797,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "65fb758459c31fffa7",
       "title": "Advertisement for 6 (six) Additional Public Prosecutors for Valsad District and 1 (one) female Additional Public Prosecutor for the Special POCSO Court.",
       "org": 17,
@@ -815,7 +817,7 @@
       "source": "region-GJ-47abc321"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "78d1c123ba3223df55",
       "title": "Additional Public Prosecutor Advertisement – 2026",
       "org": 17,
@@ -837,7 +839,7 @@
       "source": "region-GJ-87a6dcd7"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "7da8200ac2cfc85ae2",
       "title": "Public Prosecutor Vacancy 2026",
       "org": 17,
@@ -859,7 +861,7 @@
       "source": "region-GJ-87a6dcd7"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8c3b1844cd1194bcb8",
       "title": "Women Public Prosecutor Advertisement – 2026",
       "org": 17,
@@ -881,7 +883,7 @@
       "source": "region-GJ-87a6dcd7"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "acc48c5fa2dccd5e97",
       "title": "Advertisement for District Public Prosecutor",
       "org": 17,
@@ -909,7 +911,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "f7975ce50b035e89b4",
       "title": "Announcement to fill up a total of 20 (twenty) new posts of Additional Public Prosecutor in Ahmedabad (City) District.",
       "org": 17,
@@ -937,7 +939,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "02d0053d3f66886700",
       "title": "Fire and Rescue Officer (Driver)(Trainee) - Fire and Rescue Services",
       "org": 1,
@@ -955,7 +957,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "05c44326dfa48f0106",
       "title": "Assistant Professor in Radiodiagnosis (I NCA-LC/AI) - Medical Education",
       "org": 1,
@@ -973,7 +975,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "08c9bee38c851a3e66",
       "title": "Stores/Purchase Officer - PART-I (GRL.CATEGORY) (II NCA-SC) - Kerala Co-operative Milk Marketing Federation Ltd",
       "org": 1,
@@ -991,7 +993,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "0911769300008dd4b7",
       "title": "Assistant Professor in Arabic (VII NCA-SC) - Kerala Collegiate Education Department",
       "org": 1,
@@ -1009,7 +1011,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "0b439a94645043edfe",
       "title": "Assistant Manager (II NCA-LC/AI) - Kerala State Backward Classes Development Corporation Ltd",
       "org": 1,
@@ -1027,7 +1029,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "11285c4f1a1c126f12",
       "title": "Assistant Professor in Radiodiagnosis (I NCA-Ezhava/Billava/Thiyya) - Medical Education",
       "org": 1,
@@ -1045,7 +1047,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1b66427b8d133b6453",
       "title": "Marketing Mgr.(Fertilizer) Part-I(Grl Category)(II NCA-E/B/T) - State Co-operative Marketing Federation Ltd",
       "org": 1,
@@ -1063,7 +1065,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1e2e8891c40794aa94",
       "title": "Field Officer - Part-I(Grl.Category)(II NCA-SC&LC/AI) - Kerala State Co-operative Marketing Federation Ltd",
       "org": 1,
@@ -1082,7 +1084,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1fffae79d19f2f0940",
       "title": "Assistant Legislative Counsel (Grade IV of Indian Legal Service)",
       "org": 0,
@@ -1098,7 +1100,7 @@
       "source": "ads"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "222e30075293d05d11",
       "title": "Assistant Personnel officer - Kerala State Cashew Development Corporation Limited",
       "org": 1,
@@ -1116,7 +1118,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "23ed23af1f094acdf9",
       "title": "Driver Cum Office Attendant-Light Motor Vehicle Part- II(Society Category)(I NCA-E/T/B) - KSCARD Bank",
       "org": 1,
@@ -1134,7 +1136,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "2705ceec451be134f5",
       "title": "Fitter (SKB) - Travancore Sugars & Chemicals Limited",
       "org": 1,
@@ -1152,7 +1154,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "2ee4ed90806b7aa0e7",
       "title": "Assistant Gr-II/Junior Assistant Part-III (Society Category) (IV NCA-SC) - MATSYAFED",
       "org": 1,
@@ -1170,7 +1172,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "30ee820c5502a0cd42",
       "title": "Assistant Professor in Orthopaedics - Medical Education",
       "org": 1,
@@ -1188,7 +1190,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "42399ffab9bf57220b",
       "title": "Clerk - Part-II (Society Category) (II NCA-LC/AI&Viswakarma) - RUBBERMARK",
       "org": 1,
@@ -1207,7 +1209,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "4c07bf39dea54ff5a3",
       "title": "Assistant Professor in Arabic (XV NCA-ST) - Kerala Collegiate Education Department",
       "org": 1,
@@ -1225,7 +1227,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "537054cf96e73f16cf",
       "title": "Accounts Officer - Part-I (Grl.Category) (IV NCA-SC) - Kerala Co-operative Milk Marketing Federation Limited",
       "org": 1,
@@ -1243,7 +1245,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "5505ceafb3a8670ca6",
       "title": "Assistant Professor in Arabic (XIII NCA-SC) - Kerala Collegiate Education Department",
       "org": 1,
@@ -1261,7 +1263,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "5b22ca9b10740cd1ff",
       "title": "Police Constable (Trainee) (Armed Police Battalion) - Kerala Police",
       "org": 1,
@@ -1279,7 +1281,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "5c4939b39c4155f4e3",
       "title": "Assistant Professor in Arabic (I NCA-SC) - Kerala Collegiate Education Department",
       "org": 1,
@@ -1297,7 +1299,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "5c6fcc77a8e56c37e4",
       "title": "Lower Division Clerk - Part-II (Society Category) (I NCA-SC) - HANTEX",
       "org": 1,
@@ -1315,7 +1317,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "5fe319c7c399dc7f3f",
       "title": "Accounts Officer (Part-II(Society Category) (III NCA-E/T/B) - Kerala Co-operative Milk Marketing Federation Ltd",
       "org": 1,
@@ -1333,7 +1335,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "67f89f2f80ab126f1d",
       "title": "Fitter Grade II - Kerala State Water Transport",
       "org": 1,
@@ -1351,7 +1353,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "722a20ad136a3e126f",
       "title": "Assistant Professor in Urdu (XIII NCA-SC) - Kerala Collegiate Education",
       "org": 1,
@@ -1369,7 +1371,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "74a58b6df53bc93810",
       "title": "Pharmacist Grade-II (Ayurveda) (I NCA-LC/AI/V) - ISM/IMS/Ayurveda Colleges",
       "org": 1,
@@ -1388,7 +1390,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "854acebff2de226a2f",
       "title": "Assistant Manager (III NCA-Muslim) - Kerala State Backward Classes Development Corporation Ltd",
       "org": 1,
@@ -1406,7 +1408,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8c1e193a9f25a1eec7",
       "title": "Deputy Manager (Fertilizer)(Part-I(Grl.Category) - Kerala State Co-operative Rubber Marketing Federation Ltd",
       "org": 1,
@@ -1424,7 +1426,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8d151806f7199c963d",
       "title": "Mixingyard Supervisor Part-II (Society Category) - RUBBERMARK",
       "org": 1,
@@ -1442,7 +1444,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8df4827df2199220a0",
       "title": "Combined Defence Services Examination (I), 2027",
       "org": 0,
@@ -1459,7 +1461,7 @@
       "syllabus": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf#page=21"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9284aa304ff3c4e2a5",
       "title": "Nurse, X-ray technician, crane & boiler roles|नर्स, एक्स-रे तकनीशियन, क्रेन और बॉयलर पद",
       "org": 9,
@@ -1480,7 +1482,7 @@
       "starts": "2026-12-19T08:00:00+05:30"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "94d4aefeb282b9f537",
       "title": "Electrician Gr II - Kerala Ceramics Limited",
       "org": 1,
@@ -1498,7 +1500,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "99640644799b8bb616",
       "title": "CBI (DSP) LDCE, 2027",
       "org": 0,
@@ -1515,7 +1517,7 @@
       "source": "upsc"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9bebab17e4801ce940",
       "title": "Pharmacist Gr-II (Homoeo) (IV NCA-ST) - Homoeopathy",
       "org": 1,
@@ -1533,7 +1535,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9eb637885dc99b3a5c",
       "title": "Assistant Professor in Neurosurgery (II NCA-ST&LC/AI) - Medical Education",
       "org": 1,
@@ -1552,7 +1554,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "adf0488bc2a26f4914",
       "title": "Electrician (IV NCA-Muslim) - Kerala State Film Development Corporation Limited",
       "org": 1,
@@ -1570,7 +1572,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "b9a388c946f17664aa",
       "title": "Junior Chemist (Hydrochemistry Branch) - Ground Water Department",
       "org": 1,
@@ -1588,7 +1590,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "bcf68f4cde92a025dc",
       "title": "Junior Overseer (Civil) - Kerala Livestock Development Board Limited",
       "org": 1,
@@ -1606,7 +1608,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "c0dc2d508a289cb9a0",
       "title": "Technician trainees & equipment attendants|तकनीशियन प्रशिक्षु और उपकरण परिचर",
       "org": 9,
@@ -1629,7 +1631,7 @@
       "starts": "2026-12-05T17:00:00+05:30"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "c380ea4f155898425f",
       "title": "Assistant Professor in Surgical Oncology (I NCA-LC/AI & Muslim) - Medical Education",
       "org": 1,
@@ -1648,7 +1650,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "c44732eaa4da25ecbc",
       "title": "Caretaker (Male) (I NCA-LC/AI) - Women and Child Development",
       "org": 1,
@@ -1666,7 +1668,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "cd04f29b52931737e9",
       "title": "Veterinary Surgeon Grade II (I NCA-SCCC) - Animal Husbandry",
       "org": 1,
@@ -1684,7 +1686,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "cf46260588465005f2",
       "title": "Public Prosecutor - Kerala State Legal Advisers (Vigilance and Anti - Corruption Bureau) Service",
       "org": 1,
@@ -1702,7 +1704,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "cf559df0ea5d435358",
       "title": "National Defence Academy and Naval Academy Examination (I), 2027",
       "org": 0,
@@ -1719,7 +1721,7 @@
       "syllabus": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf#page=19"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "cfdcfea6e299de91b1",
       "title": "Peon/Watchman (II NCA-E/T/B/ST/OBC/M/D/V/LC/AI)- Kerala State Financial Enterprises Limited",
       "org": 1,
@@ -1738,7 +1740,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d7872589788759bc19",
       "title": "Assistant Professor in General Surgery (I NCA-LC/AI) - Medical Education",
       "org": 1,
@@ -1756,7 +1758,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d787701d185f9605d2",
       "title": "Assistant Professor in General Surgery - Medical Education",
       "org": 1,
@@ -1774,7 +1776,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "e23779d758389bbb02",
       "title": "Mixingyard Supervisor (Part-I (General Category)) - Kerala State Co-operative Rubber Marketing Federation Ltd",
       "org": 1,
@@ -1792,7 +1794,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "edb2668eb86de6d46e",
       "title": "Woman Police Constable (Women Police Battalion) (I NCA-SCCC) - Kerala Police",
       "org": 1,
@@ -1810,7 +1812,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "f267ca92a6791664db",
       "title": "Dredger Cleaner - Irrigation",
       "org": 1,
@@ -1846,7 +1848,7 @@
       "starts": "2026-12-04T00:00:00+05:30"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "f71a5f8603394ab7c5",
       "title": "Welder - Travancore Sugars & Chemicals Limited",
       "org": 1,
@@ -1864,7 +1866,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "fd8c1d6758e593fa43",
       "title": "Beat Forest Officer (I NCA-SC/ST/M/HN/E/B/T/V) - Forest and Wildlife",
       "org": 1,
@@ -1883,7 +1885,7 @@
       "lookup": "https://www.keralapsc.gov.in/syllabus1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "54b96f74721e00b415",
       "title": "Advertisement for the selection of yoga instructors on a remuneration basis.",
       "org": 20,
@@ -1912,7 +1914,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "68f7d68a66646bcd8b",
       "title": "Correction Notice for the Recruitment of Data Entry Operator (DEO) on Contractual Basis – Watershed Cell-cum-Data Centre (WCDC), Pakur",
       "org": 20,
@@ -1932,7 +1934,7 @@
       "source": "region-JH-5ee36958"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "fcfd73acaeccfae89f",
       "title": "Important Notice regarding Recruitment to the Post of District Level and Block level Accountant-cum-Computer Operator under Pradhan Mantri Awaas Yojana (Gramin).",
       "org": 20,
@@ -1961,7 +1963,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "287fa33f66327a3510",
       "title": "Re-advertisement Notice for the posts of Aganwadi Helper of AWC Youkmakroom, GM Pore",
       "org": 44,
@@ -1990,7 +1992,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "79abc489bcf5079747",
       "title": "Ladakh graduate and higher-level posts|लद्दाख स्नातक और उच्च स्तर के पद",
       "org": 44,
@@ -2012,7 +2014,7 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17976642488653.pdf#page=42"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "00d6b580f5fec30135",
       "title": "District Selection Committee, Akola – Direct Recruitment for the Post of Revenue Servant (Kotwal) – 2026",
       "org": 24,
@@ -2053,7 +2055,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "034ed436956ac43f33",
       "title": "Notification for Recruitment of Mahasul Sevak (Kotwal) – Tahsil Office, Mangrulpir",
       "org": 24,
@@ -2073,7 +2075,7 @@
       "source": "region-MH-bbac3591"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "043f18e81fbc1a4b97",
       "title": "Notification for Recruitment of Mahasul Sevak (Kotwal) – Tahsil Office, Washim",
       "org": 24,
@@ -2094,7 +2096,7 @@
       "source": "region-MH-bbac3591"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "0d384472e54997aad0",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Katol Tahsil",
       "org": 24,
@@ -2117,7 +2119,7 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974108215353.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "10d65c925c8f1c35de",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Umred Tahsil",
       "org": 24,
@@ -2138,7 +2140,7 @@
       "scheme": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974072533592.pdf#page=4"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1af21ffdcfeaf734ea",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Hingna Tahsil",
       "org": 24,
@@ -2161,7 +2163,7 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974063649521.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1bd1bbba871040257a",
       "title": "Regarding the filling of vacant Revenue Servant (Kotwal) posts in Ambajogai and Kej talukas within the Ambajogai subdivision.",
       "org": 24,
@@ -2196,7 +2198,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1f6ec4def539891eaf",
       "title": "Shirpur Sub Division Dist. Dhule – Shirpur and Shindkheda Taluka Revenue Servant (Kotwal) Recruitment 2026 Advertisement.",
       "org": 24,
@@ -2225,7 +2227,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "3a02e5a6515d0eaf10",
       "title": "Compassionate Appointment Group – C: Details of Available Vacant Posts (Annexure – F)",
       "org": 24,
@@ -2245,7 +2247,7 @@
       "source": "region-MH-471f9021"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "3a61641fd0ce8d4de7",
       "title": "Application for the post of Mahasul Sevak (Kotwal).",
       "org": 24,
@@ -2273,7 +2275,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "4dcd1da468dac053cd",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Nagpur Gramin Tahsil",
       "org": 24,
@@ -2294,7 +2296,7 @@
       "scheme": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974125899126.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "550bcfe88088db4143",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Nagpur City Tahsil",
       "org": 24,
@@ -2317,7 +2319,7 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974169736247.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "5e9b6a04ac03fef761",
       "title": "Dhule Sub Division Dist-Dhule, Dhule and Sakri Revenue Servant (Kotwal) Recruitment – 2026 Advertisement.",
       "org": 24,
@@ -2346,7 +2348,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "6130f59d7fd3bb3817",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Narkhed Tahsil",
       "org": 24,
@@ -2367,7 +2369,7 @@
       "scheme": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974115412081.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "717f3919438eb37319",
       "title": "Notification for Recruitment of Mahasul Sevak (Kotwal) – Tahsil Office, Karanja",
       "org": 24,
@@ -2387,7 +2389,7 @@
       "source": "region-MH-bbac3591"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "7ee6805de215b7191b",
       "title": "Notification for Recruitment of Mahasul Sevak (Kotwal) – Tahsil Office, Malegaon",
       "org": 24,
@@ -2408,7 +2410,7 @@
       "source": "region-MH-bbac3591"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "7f5d5aa135ae350f7e",
       "title": "Advertisement for contractual medical officer at ART centre Beed and ART centre Ambajogai under MSACS.",
       "org": 24,
@@ -2442,7 +2444,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "847bf2c3e5ab59127e",
       "title": "Notification for Recruitment of Mahasul Sevak (Kotwal) –Tahsil Office, Manora",
       "org": 24,
@@ -2463,7 +2465,47 @@
       "source": "region-MH-bbac3591"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
+      "id": "8514b0dfed6359184d",
+      "title": "Parli Vaijnath Subdivision: Advertisement for the recruitment of Revenue Attendants (Kotwals) – 2026.",
+      "org": 24,
+      "ref": "Beed",
+      "end": "2027-01-01T00:00:00+05:30",
+      "pdf": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17978312652827.pdf",
+      "portal": "https://beed.gov.in/en/notice_category/recruitment/",
+      "apply": "",
+      "level": 0,
+      "criteria": "Check the original notice for qualifications, age and local rules.|योग्यता, आयु और स्थानीय शर्तों के लिए मूल विज्ञापन देखें।",
+      "exam": "No separate syllabus matched. Check the official notice.|अलग पाठ्यक्रम नहीं मिला। आधिकारिक सूचना देखें।",
+      "topics": [],
+      "region": "MH",
+      "day": "2026-12-21",
+      "dateOnly": true,
+      "indexOnly": true,
+      "source": "region-MH-471f9021",
+      "readings": [
+        {
+          "kind": "deadline",
+          "page": 1,
+          "text": "31 Dec 2026",
+          "origin": "ocr"
+        },
+        {
+          "kind": "eligibility",
+          "page": 2,
+          "text": "वयोमर्यादा 40 ऐवजी 41 वर्षे राहील.) 3) महसूल सेवक (कोतवाल) हे पद वर्ग चार संवर्गात मोडत नाही ब सदरील पद हे अवर्गीकृत असल्यामुळे दिव्यांग, प्रकल्प/भूकंपग्रस्त, अंशकालीन, खेळाडू, माजी सैनिक इत्यादीसाठी देण्यात आलेली वयोमर्यादेतील शिथीलता व आरक्षण महसूल सेवक…",
+          "origin": "ocr"
+        },
+        {
+          "kind": "syllabus",
+          "page": 2,
+          "text": "अभ्यासक्रमावर आधारीत असेल यात सामान्य ज्ञान,अंकगणित, मराठी भाषा विषय व जिल्हयाची भौगोलीक माहिती चालू घडामोडी इत्यादी विषयाचा समावेश असेल. 9",
+          "origin": "ocr"
+        }
+      ]
+    },
+    {
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "86524f5eb5c1ec8771",
       "title": "Shirpur Sub Division Revenue Servant (Kotwal) Recruitment-2026 – Press Note",
       "org": 24,
@@ -2483,7 +2525,7 @@
       "source": "region-MH-8abbbb5e"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "86766e565b5e7b5b0f",
       "title": "Office of Tehsildar and Taluka Magistrate, Amravati- Manifesto",
       "org": 24,
@@ -2518,7 +2560,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8be05bbbf4e84388e5",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Saoner Tahsil",
       "org": 24,
@@ -2541,7 +2583,7 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974119725283.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8ee9ccc8c17082f25e",
       "title": "Advertisement for various posts under the National AYUSH Mission, Beed.",
       "org": 24,
@@ -2561,7 +2603,7 @@
       "source": "region-MH-471f9021"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "912177080add918d0e",
       "title": "Schedule for Revenue Servant (Kotwal) Recruitment, Selu 2026",
       "org": 24,
@@ -2589,7 +2631,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "97affada082a33f54c",
       "title": "Notification for Recruitment of Mahasul Sevak (Kotwal) – Tahsil Office, Risod.",
       "org": 24,
@@ -2609,7 +2651,7 @@
       "source": "region-MH-bbac3591"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9b3c2053b0a6bbcab4",
       "title": "Advertisement for the appointment to the post of Legal Officer (Contractual)",
       "org": 24,
@@ -2637,7 +2679,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9dd1eb2be7a9b80871",
       "title": "Mahsul Sevak (Kotwal) Purandar Taluka Recruitment 2026",
       "org": 24,
@@ -2671,7 +2713,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9f3120c53ae20980a3",
       "title": "Advertisement – Recruitment for the post of Kotwal.",
       "org": 24,
@@ -2691,7 +2733,7 @@
       "source": "region-MH-fe75f6e3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "a627451907610df453",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Kuhi Tahsil",
       "org": 24,
@@ -2712,7 +2754,7 @@
       "scheme": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974121804985.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "ae94abaf8415f438f5",
       "title": "Office of the Tahsildar and Taluka Magistrate, Chandur Railway- Manifesto",
       "org": 24,
@@ -2741,7 +2783,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "b0ee229984823d10e5",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Kalmeshwar Tahsil",
       "org": 24,
@@ -2764,7 +2806,7 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974117812601.pdf#page=3"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "c135278955f4dc4d80",
       "title": "Schedule for Revenue Servant (Kotwal) Recruitment, Wardha 2026",
       "org": 24,
@@ -2792,7 +2834,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d932cdfb53877d8277",
       "title": "Regarding the publication of taluka-wise advertisements for the recruitment of Revenue Attendants (Kotwals) – 2026.",
       "org": 24,
@@ -2833,7 +2875,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "ddd2ac6fa74edde2eb",
       "title": "Office of the Divisional Commissioner, Amravati – Recruitment Advertisement for the Post of Legal Officer (Contractual) – 2026",
       "org": 24,
@@ -2861,7 +2903,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "e356e7902dd22ca3d2",
       "title": "Dhule Sub Division Revenue Servant (Kotwal) Recruitment-2026 – Press Note",
       "org": 24,
@@ -2881,7 +2923,7 @@
       "source": "region-MH-8abbbb5e"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "e6d0c85decf9f57e56",
       "title": "Revenue Attendant (Kotwal) Vacancy Recruitment 2026 Notification",
       "org": 24,
@@ -2910,7 +2952,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "e88ef5407c4c045e3d",
       "title": "Mehsul Sevak (Kotwal) Recruitment Jahirnama 2026, Tal. Guhagar, Dist. Ratnagiri",
       "org": 24,
@@ -2930,7 +2972,7 @@
       "source": "region-MH-fdfd2c2d"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "ea49ee5fe9d440987d",
       "title": "Revenue Sevak (Kotwal) Recruitment- 2026 Taluka Pen",
       "org": 24,
@@ -2950,7 +2992,7 @@
       "source": "region-MH-1679d58b"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "eaa5051730d6a4df7d",
       "title": "Advertisement of Recruitment for the post of Kotwal-2026 (Revenue Sevak) at Bhiwapur Tahsil",
       "org": 24,
@@ -2973,7 +3015,47 @@
       "syllabus": "https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17974128202986.pdf#page=4"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
+      "id": "eb0dda8ba3cf4a1a07",
+      "title": "Patoda Sub-division: Advertisement for the Recruitment of Mahsul Sevak (Kotwals) – 2026",
+      "org": 24,
+      "ref": "Beed",
+      "end": "2027-01-01T00:00:00+05:30",
+      "pdf": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17978323983716.pdf",
+      "portal": "https://beed.gov.in/en/notice_category/recruitment/",
+      "apply": "",
+      "level": 0,
+      "criteria": "Check the original notice for qualifications, age and local rules.|योग्यता, आयु और स्थानीय शर्तों के लिए मूल विज्ञापन देखें।",
+      "exam": "No separate syllabus matched. Check the official notice.|अलग पाठ्यक्रम नहीं मिला। आधिकारिक सूचना देखें।",
+      "topics": [],
+      "region": "MH",
+      "day": "2026-12-21",
+      "dateOnly": true,
+      "indexOnly": true,
+      "source": "region-MH-471f9021",
+      "readings": [
+        {
+          "kind": "eligibility",
+          "page": 2,
+          "text": "वयोमर्यादा 40 ऐवजी 41 वर्षे राहील.) 3) महसूल सेबक (कोतवाल) हे पद वर्ग चार संवर्गात मोडत नाही व सदरील पद हे अवर्गीकृत असल्यामुळे दिव्यांग, प्रकल्प/भूकंपग्रस्त, अंशकालीन, खेळाडू, माजी सैनिक इत्यादीसाठी देण्यात आलेली वयोमर्यादेतील शिथीलता व आरक्षण महसूल सेवक…",
+          "origin": "ocr"
+        },
+        {
+          "kind": "syllabus",
+          "page": 3,
+          "text": "अभ्यासक्रमावर आधारीत असेल यात सामान्य ज्ञान,अंकगणित, मराठी भाषा विषय व जिल्हयाची भौगोलीक माहिती चालू घडामोडी इत्यादी विषयाचा समावेश असेल. 'ड)निवड कार्यपथ्दती, अटी व. शर्ती :- 1. गुणवत्ता क्रम हा लेखी परीक्षेत मिळालेल्या गुणांच्या आधारावर म्हणजेच एकूण 100…",
+          "origin": "ocr"
+        },
+        {
+          "kind": "deadline",
+          "page": 6,
+          "text": "31 Dec 2026",
+          "origin": "ocr"
+        }
+      ]
+    },
+    {
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "ebe99e84e5415f615f",
       "title": "Notification regarding the filling of vacant posts in the Revenue Servant (Kotwal) cadre in accordance with reservation policies – Taluka Murud",
       "org": 24,
@@ -3014,7 +3096,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "0b944fb4a938de14f1",
       "title": "Advertisement for a Special Recruitment Drive for Persons with Disabilities",
       "org": 23,
@@ -3043,7 +3125,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "079138cbef1b7780bd",
       "title": "Applications are invited for the Contractual / Temporary Trauma Registry Assistant",
       "org": 33,
@@ -3072,7 +3154,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "128fb62184f8ad372f",
       "title": "Recruitment Notification for Various Contractual Posts – District Health Society, Coimbatore",
       "org": 33,
@@ -3102,7 +3184,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "1ff5d489cd6d6baaee",
       "title": "Applications are invited from eligible female candidates for the post of Social Worker in Special Juvenile Police Unit under contract basis",
       "org": 33,
@@ -3123,7 +3205,7 @@
       "source": "region-TN-da72ffd1"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "25878f35a62d5a0860",
       "title": "Recruitment – Eminent Senior Advocate",
       "org": 33,
@@ -3144,7 +3226,7 @@
       "source": "region-TN-97fa5000"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "37a6746b939f426642",
       "title": "Jeep Drivers Recruitment – Rural Development and Panchayat Raj Unit, Coimbatore",
       "org": 33,
@@ -3166,7 +3248,7 @@
       "source": "region-TN-2bf82af4"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "39065e364f5e6b553f",
       "title": "District Health Society, Tiruppur District – Recruitment for various post under NHM to Medical College Hospital – reg.",
       "org": 33,
@@ -3195,7 +3277,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "47f4005a727d1c68ca",
       "title": "Post for which applications are invited: Assistant-cum-Data Entry Operator – 1 Vacancy-10-12-2026",
       "org": 33,
@@ -3217,7 +3299,7 @@
       "source": "region-TN-d116e800"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "516c7b55cc8cf4ffbd",
       "title": "Applications are invited for the purely Contractual/ Temporary Lab Technician post 09.12.2026",
       "org": 33,
@@ -3258,7 +3340,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "6e29903c7b1ab46af8",
       "title": "Applications are invited for vacant posts in the Government Medical College Hospital, Government Hospsital, District Siddha Medial Office functioning in Nilgiris District",
       "org": 33,
@@ -3287,7 +3369,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "739d3eb2e9c24634a1",
       "title": "Applications are invited for the Post of Assistant-cum-Data Entry Operator at the District Child Protection Unit (DCPU), Vellore",
       "org": 33,
@@ -3309,7 +3391,7 @@
       "source": "region-TN-3f9fa370"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "935ceaaa51e8fa296b",
       "title": "Applications Invited for Support Person Positions for Children Affected by Sexual Offences",
       "org": 33,
@@ -3338,7 +3420,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "9860d45667534b2b9a",
       "title": "District Health Society-RBSK AYURVIDHYA-Recruitment-11.12.2026",
       "org": 33,
@@ -3368,7 +3450,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "a54a516595c4d1f85c",
       "title": "Recruitment – District Child Protection Unit",
       "org": 33,
@@ -3390,7 +3472,7 @@
       "source": "region-TN-97fa5000"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "afe86b2a585bbfeae0",
       "title": "Recruitment Notification – District Child Protection Unit",
       "org": 33,
@@ -3419,7 +3501,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "b91a4e88f2962c1886",
       "title": "Applications are invited from eligible candidates for the Post of Case Worker at the Child Helpline – 1098",
       "org": 33,
@@ -3449,7 +3531,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "cf00e1362055caf295",
       "title": "Department of Rural Development and Panchayat Raj -Applications are invited for the vacant posts of Village Panchayat Secretary in Chengalpattu District.",
       "org": 33,
@@ -3469,7 +3551,7 @@
       "source": "region-TN-b74ed66d"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d1fb98060c47e2a20a",
       "title": "Recruitment Notice for One Stop Centre Vacancies – Social Welfare Department, Coimbatore",
       "org": 33,
@@ -3498,7 +3580,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "d91a4deb5ae39a4693",
       "title": "Recruitment – District Health Society Tiruvallur",
       "org": 33,
@@ -3520,7 +3602,7 @@
       "source": "region-TN-63bee49f"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "e923a81c6cb2cc2e7d",
       "title": "Applications are invited from eligible candidates to fill vacant positions on a contractual basis with a consolidated salary, through the District Health Society under the Department of Medical and Family Welfare.",
       "org": 33,
@@ -3540,7 +3622,7 @@
       "source": "region-TN-a0e11f06"
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "f1d07c2d54dc6d7197",
       "title": "Department of Rural Development and Panchayat Raj -Applications are invited for the vacant posts of Village Panchayat Secretary in Kancheepuram District.",
       "org": 33,
@@ -3569,7 +3651,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "fc9efe7dce0168846c",
       "title": "Applications are invited for the post of IT Staff for contract Basis in the District Social Welfare Office (Sakhi – One Stop Centre)",
       "org": 33,
@@ -3656,7 +3738,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "3edbff5f44936c14d2",
       "title": "Recruitment Notice For The Post Of ASHA in Different Sub Centres Under Asansol Sub Division",
       "org": 38,
@@ -3684,7 +3766,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "75fc1ddcd095351bb6",
       "title": "Contractual Recruitment Notice for the Post of Superintendent at the Boys’ Ashram Hostel of Matelli Rastrabhasa Hindi High School under Matiali Development Block, Jalpaiguri (Memo No. 2926/BDO/MAT, Dated: 14/12/2026).",
       "org": 38,
@@ -3712,7 +3794,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "84bbd1734146fe4824",
       "title": "Recruitment Notice under Office of the Chief Medical Officer of Health, Purulia",
       "org": 38,
@@ -3741,7 +3823,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "8a3cc2e9646c808f99",
       "title": "Recruitment Notice For The Post Of ASHA in Different Sub Centres Under Durgapur Sub Division",
       "org": 38,
@@ -3769,7 +3851,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "a461672876275e64d3",
       "title": "Notice for recruitment to the various post under Office of the Principal ,Malda Medical College ,Malda",
       "org": 38,
@@ -3798,7 +3880,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "b9026cd80bc145db20",
       "title": "Contractual Recruitment Notice for Various Vacant Posts under NHM (RBSK) and NUHM Programmes by the District Health & Family Welfare Samiti (DH&FWS), Jalpaiguri (Memo No. DHFWS/Jal./1628/26, Dated: 15/12/2026).",
       "org": 38,
@@ -3832,7 +3914,7 @@
       ]
     },
     {
-      "seen": "2026-12-21T09:53:47+05:30",
+      "seen": "2026-12-21T11:27:49+05:30",
       "id": "f4c24c87ba8583255f",
       "title": "Recruitment Notice under Office of the Chief Medical Officer of Health, Purulia",
       "org": 38,
@@ -3903,6 +3985,69 @@
       "date": "2026-12-21",
       "region": "MH",
       "source": "region-MH-471f9021"
+    },
+    {
+      "id": "42eec314c39049d03e",
+      "org": 24,
+      "title": "Patoda Sub-division: Advertisement for the Recruitment of Mahsul Sevak (Kotwals) – 2026",
+      "url": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17978323983716.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-471f9021"
+    },
+    {
+      "id": "703fcedd3fa664015e",
+      "org": 24,
+      "title": "Public Notice 01/2026 Regarding the filling of vacant Police Patil posts in the Pachora SubDivision.",
+      "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-5b11db2f"
+    },
+    {
+      "id": "98cf2b39cc33223323",
+      "org": 24,
+      "title": "Parli Vaijnath Subdivision: Advertisement for the recruitment of Revenue Attendants (Kotwals) – 2026.",
+      "url": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17978312652827.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-471f9021"
+    },
+    {
+      "id": "b3286332b6de020abe",
+      "org": 24,
+      "title": "Public notice- 01/2026 Regarding the filling of vacant Police Patil posts in the Jalgaon SubDivision.",
+      "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976918613196.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-5b11db2f"
+    },
+    {
+      "id": "c17483b54a69a1a6e9",
+      "org": 24,
+      "title": "Public Notice 01/2026 Regarding the filling of vacant Police Patil posts in the Erandol SubDivision.",
+      "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976022367722.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-5b11db2f"
+    },
+    {
+      "id": "cd5d57b686d3228ef1",
+      "org": 24,
+      "title": "Public Notice 01/2026 Regarding the filling of vacant Police Patil posts in the Amalner SubDivision.",
+      "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976016218652.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-5b11db2f"
+    },
+    {
+      "id": "d10067d13f78d0c6e5",
+      "org": 24,
+      "title": "Public notice- 01/2026 Regarding the filling of vacant Police Patil posts in the Faizpur SubDivision.",
+      "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17975997155121.pdf",
+      "date": "2026-12-21",
+      "region": "MH",
+      "source": "region-MH-5b11db2f"
     },
     {
       "id": "277119744d54811467",
@@ -4064,24 +4209,6 @@
       "date": "2026-12-18",
       "region": "OD",
       "source": "region-OD-78cc3073"
-    },
-    {
-      "id": "b1513839a3bc3a220d",
-      "org": 29,
-      "title": "ରେଙ୍ଗାଲି ଓରମାସ୍ (ORMAS) କୃଷକ ଉତ୍ପାଦକ କମ୍ପାନୀ ଲିମିଟେଡ୍ ପକ୍ଷରୁ ଆକାଉଣ୍ଟାଣ୍ଟ (ହିସାବରକ୍ଷକ) ପଦବୀ ନିମନ୍ତେ ନିଯୁକ୍ତି ବିଜ୍ଞାପନ, ବିଜ୍ଞାପନ ସଂଖ୍ୟା ୦୨, ତାରିଖ ୧୬/୧୨/୨୦୨୬",
-      "url": "https://sambalpur.odisha.gov.in/sites/default/files/2026-12/RENGALI%20FPO%20ACCOUNTANT%20ADVERTISEMENT-1.pdf",
-      "date": "2026-12-18",
-      "region": "OD",
-      "source": "region-OD-ab54773a"
-    },
-    {
-      "id": "fe3ed7e556a0210093",
-      "org": 29,
-      "title": "ରେଙ୍ଗାଲି ଓରମାସ୍ (ORMAS) କୃଷକ ଉତ୍ପାଦକ କମ୍ପାନୀ ଲିମିଟେଡ୍ ପକ୍ଷରୁ ମୁଖ୍ୟ ନିର୍ବାହୀ ଅଧିକାରୀ (CEO) ପଦବୀ ନିମନ୍ତେ ନିଯୁକ୍ତି ବିଜ୍ଞାପନ, ବିଜ୍ଞାପନ ସଂଖ୍ୟା–୦୧,ତାରିଖ–୧୬/୧୨/୨୦୨୬",
-      "url": "https://sambalpur.odisha.gov.in/sites/default/files/2026-12/RENGALI%20FPO%20CEO%20advertisement.pdf",
-      "date": "2026-12-18",
-      "region": "OD",
-      "source": "region-OD-ab54773a"
     },
     {
       "id": "9d1bb94de67a5d4d6a",
@@ -6174,15 +6301,6 @@
       "source": "region-TN-b6845aab"
     },
     {
-      "id": "425b302c3f8998e2cb",
-      "org": 33,
-      "title": "Village Panchayat Secretary Recruitment – Rural Development and Panchayat Raj Department, Karur.",
-      "url": "https://cdn.s3waas.gov.in/s3bbf94b34eb32268ada57a3be5062fe7d/uploads/2026/12/17963644057688.pdf",
-      "date": "2026-12-04",
-      "region": "TN",
-      "source": "region-TN-4672a663"
-    },
-    {
       "id": "4df5b04cb867cc059f",
       "org": 33,
       "title": "Village Panchayat Secretary Recruitment – Rural Development and Panchayat Raj Department, Tenkasi",
@@ -6190,24 +6308,6 @@
       "date": "2026-12-04",
       "region": "TN",
       "source": "region-TN-349df4d5"
-    },
-    {
-      "id": "4f75a3368c28cd9247",
-      "org": 33,
-      "title": "Notification for filling up of Panchayat Secretary Post in Rural Development and Panchayat Raj Department in Tirunelveli District by Direct Recruitment",
-      "url": "https://cdn.s3waas.gov.in/s36a9aeddfc689c1d0e3b9ccc3ab651bc5/uploads/2026/12/17961034881695.pdf",
-      "date": "2026-12-04",
-      "region": "TN",
-      "source": "region-TN-12a16ec3"
-    },
-    {
-      "id": "692e9c3377ef035f5f",
-      "org": 33,
-      "title": "Applications are invited for the District Level Village Panchayat Secretary Vacancies",
-      "url": "https://cdn.s3waas.gov.in/s3e46de7e1bcaaced9a54f1e9d0d2f800d/uploads/2026/12/17962843513009.pdf",
-      "date": "2026-12-04",
-      "region": "TN",
-      "source": "region-TN-263bbc5f"
     },
     {
       "id": "6cfbeae90ccc8e9c19",
@@ -6280,15 +6380,6 @@
       "date": "2026-12-04",
       "region": "TN",
       "source": "region-TN-b6845aab"
-    },
-    {
-      "id": "f072aa67cd6dc8271f",
-      "org": 33,
-      "title": "Village Panchayat Secretary Recruitment – Rural Development and Panchayat Raj Department, Coimbatore",
-      "url": "https://cdn.s3waas.gov.in/s3d9fc5b73a8d78fad3d6dffe419384e70/uploads/2026/11/17960398967150.pdf",
-      "date": "2026-12-04",
-      "region": "TN",
-      "source": "region-TN-2bf82af4"
     },
     {
       "id": "5df75d7f5cbeb63bd8",
@@ -6381,15 +6472,6 @@
       "source": "region-OD-77d54e95"
     },
     {
-      "id": "6e64a6bb59b313dced",
-      "org": 46,
-      "title": "Engagement of Consultant in KVK – 03.12.2026",
-      "url": "https://cdn.s3waas.gov.in/s3ec8ce6abb3e952a85b8551ba726a1227/uploads/2026/12/17963589201492.pdf",
-      "date": "2026-12-03",
-      "region": "PY",
-      "source": "region-PY-29d611a3"
-    },
-    {
       "id": "b07337cfd1cb12a243",
       "org": 33,
       "title": "Temporary appointment order for the post of Record Clerk in the S. Pudur Panchayat Union, Sivaganga District",
@@ -6467,15 +6549,6 @@
       "date": "2026-12-02",
       "region": "RJ",
       "source": "region-RJ-2998ae43"
-    },
-    {
-      "id": "1fee68708ab9c18da1",
-      "org": 33,
-      "title": "Applications are invited for Support Person – DCPU",
-      "url": "https://cdn.s3waas.gov.in/s3e46de7e1bcaaced9a54f1e9d0d2f800d/uploads/2026/12/17961257433731.pdf",
-      "date": "2026-12-02",
-      "region": "TN",
-      "source": "region-TN-263bbc5f"
     },
     {
       "id": "b4cbf759d7f80efe7f",
