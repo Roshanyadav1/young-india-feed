@@ -11,6 +11,24 @@ class Checks(unittest.TestCase):
         self.assertIn('Diploma',c.sections('6. Age limit: 18–40 7. Qualification: Diploma 8. Mode of selection'))
         self.assertIn('SSLC',c.sections('8. Qualifications SSLC with 5 years of experience Note: read'))
         self.assertEqual(c.sections('No recognised heading'),'')
+    def test_railway_dates(self):
+        end=c.closing_date('Closing date for Submission of Online Application 13.11.2026 (23:59 hours)')
+        self.assertEqual(end.isoformat(),'2026-11-13T23:59:00+05:30')
+        self.assertIsNone(c.closing_date('Opening date 13.11.2026'))
+        self.assertEqual(c.rail_post('NTPC (Under Graduate)'),'NTPC (Under Graduate)')
+        self.assertEqual(c.rail_post('Station Master'),'Station Master')
+    def test_ssc_without_notice_file(self):
+        later=(c.NOW+c.timedelta(days=9)).isoformat()
+        exam=dict(id='x',examId='e',examCode='CGL',examYear='2027',examName='Combined Graduate Level Examination',
+                  applicationStartDate='2026-01-01',applicationEndDate=later,isActive=True,attachments=[])
+        with patch.object(c,'ssc_api',side_effect=[[],[exam]]):
+            jobs,_=c.ssc()
+        self.assertEqual((jobs[0]['pdf'],jobs[0]['apply']),(c.SSC,c.SSC))
+        self.assertIn('official SSC portal',jobs[0]['extra'])
+    def test_railway_rows(self):
+        html='<table><tr class="publicR"><td>1</td><td>09/2026</td><td>Notification</td><td>Detailed notice</td><td>05-11-2026</td><td><select><option value="/-/image/a.pdf/x">English</option></select></td></tr></table>'
+        title,day,url=c.rail_rows(html)[0]
+        self.assertEqual((title,str(day),url),('Detailed notice','2026-11-05',c.RR+'-/image/a.pdf/x'))
     def test_outage(self):
         def upsc(): raise ValueError('unavailable')
         def kerala(): return [],[]

@@ -2,6 +2,7 @@
 import regional, sys, details, crawl, reader
 import concurrent.futures as cf
 import hashlib
+from html import unescape
 import io
 import json
 import logging
@@ -23,7 +24,9 @@ KE = 'https://www.keralapsc.gov.in/'
 DL = 'https://dsssb.delhi.gov.in/'
 BH = 'https://bpsc.bihar.gov.in/'
 IB = 'https://www.ibps.in/'
-HOSTS = regional.HOSTS | {'www.rcfltd.com','opportunities.rbi.org.in','www.rbi.org.in','rbidocs.rbi.org.in'} | {urlparse(u).hostname for u in (UP, KE, DL, BH, IB)} | {'upsc.gov.in','keralapsc.gov.in','ibpsreg.ibps.in','upsconline.nic.in','thulasi.psc.kerala.gov.in'}
+SSC = 'https://ssc.gov.in/'
+RR = 'https://rrb.indianrailways.gov.in/'
+HOSTS = regional.HOSTS | {'www.rcfltd.com','opportunities.rbi.org.in','www.rbi.org.in','rbidocs.rbi.org.in'} | {urlparse(u).hostname for u in (UP, KE, DL, BH, IB, SSC, RR)} | {'upsc.gov.in','keralapsc.gov.in','ibpsreg.ibps.in','upsconline.nic.in','thulasi.psc.kerala.gov.in'}
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / '.cache'
 OUT = ROOT / 'public' / 'feed.json'
@@ -337,7 +340,139 @@ def rbi():
     if not checked:raise ValueError('RBI vacancy layout changed')
     return posts,news
 
-boards=[upsc,ads,kerala,delhi,bihar,banking,rcf,rbi]
+def ssc_api(path,**params):
+    url=requests.Request('GET',SSC+'api/'+path,params=params).prepare().url
+    body=json.loads(download(url))
+    if str(body.get('statusCode'))!='200' or not isinstance(body.get('data'),list):
+        raise ValueError('SSC portal response changed')
+    return body['data']
+
+def ssc_file(row):
+    for item in row.get('attachments') or []:
+        path=(item.get('path') or '').replace(chr(92),'/')
+        if path.lower().endswith('.pdf'):
+            return link(SSC,'api/attachment/'+path)
+
+def ssc_time(value,last=False):
+    if len(value)==10:
+        day=datetime.strptime(value,'%Y-%m-%d').replace(tzinfo=IST)
+        return day+timedelta(hours=23,minutes=59) if last else day
+    return datetime.fromisoformat(value.replace('Z','+00:00')).astimezone(IST)
+
+def ssc():
+    """Open applications and the notice board from the public SSC portal."""
+    board=ssc_api('general-website/portal/notice-boards',page=1,limit=40,contentType='notice-boards',
+                  key='createdAt',order='DESC',isAttachment='true',language='english',
+                  attributes='id,headline,examId,contentType,redirectUrl,startDate,endDate,language,createdAt')
+    news=[];files={}
+    for row in board:
+        url=ssc_file(row)
+        if not url: continue
+        day=ssc_time(row['createdAt']).date().isoformat()
+        news.append(notice(2,unescape(row['headline']),url,day))
+        if re.match(r'notice of\b',clean(row['headline']),re.I):
+            files.setdefault(row.get('examId'),url)
+    jobs=[]
+    for row in ssc_api('admin/5.1/liveExams'):
+        if not row.get('applicationEndDate') or row.get('isActive') is False: continue
+        end=ssc_time(row['applicationEndDate'],True)
+        if end<=NOW: continue
+        name=clean(unescape(row['examName']))
+        url=ssc_file(row) or files.get(row.get('examId'))
+        ref=row['examCode']+' '+str(row['examYear'])
+        j=job(2,name,ref,end,url or SSC,SSC,SSC,uid('ssc'+row['id']))
+        start=row.get('applicationStartDate')
+        if start and ssc_time(start)<end: j['starts']=ssc_time(start).isoformat()
+        j['criteria']='Eligibility differs by exam. Read the notice on the official SSC portal.|पात्रता हर परीक्षा में अलग है। आधिकारिक SSC पोर्टल पर विज्ञापन देखें।'
+        notes=[]
+        if 'departmental' in name.lower():
+            notes.append('Departmental exam for serving government staff only.|केवल कार्यरत सरकारी कर्मचारियों के लिए विभागीय परीक्षा।')
+        if not url:
+            notes.append('No direct notice file yet. Find it on the official SSC portal.|विज्ञापन का सीधा लिंक अभी नहीं है। आधिकारिक SSC पोर्टल पर देखें।')
+        if notes: j['extra']=' '.join(x.split('|')[0] for x in notes)+'|'+' '.join(x.split('|')[1] for x in notes)
+        jobs.append(j)
+    return jobs,news
+
+# First match wins, so the narrower names come first.
+RAIL_POSTS = [(r'under[\s-]*graduate','NTPC (Under Graduate)'),(r'NTPC','NTPC (Graduate)'),
+    (r'loco\s*pilot|\bALP\b','Assistant Loco Pilot'),(r'section\s*controller','Section Controller'),
+    (r'station\s*master','Station Master'),(r'junior\s*engineer|\bJE\b','Junior Engineer'),
+    (r'para[\s-]*medical','Paramedical'),(r'ministerial|isolated','Ministerial and Isolated categories'),
+    (r'level[\s-]*1\b','Level 1'),(r'technician','Technician')]
+
+def rail_post(text):
+    return next((name for pattern,name in RAIL_POSTS if re.search(pattern,text,re.I)),'')
+
+def rail_rows(html):
+    rows=[]
+    for tr in BeautifulSoup(html,'html.parser').select('tr.publicR'):
+        cells=tr.find_all('td')
+        if len(cells)<5: continue
+        day=datetime.strptime(clean(cells[4].get_text()),'%d-%m-%Y').date()
+        files=[(o.get_text(strip=True),o['value']) for o in tr.select('option[value^="/"]')]
+        files.sort(key=lambda f:f[0]!='English')
+        rows.append((clean(cells[3].get_text()),day,link(RR,files[0][1]) if files else ''))
+    return rows
+
+def closing_date(text):
+    found=re.search(r'closing date[^0-9]{0,90}?(\d{2})[./-](\d{2})[./-](20\d{2})(?:\s*\(?\s*(\d{1,2}):(\d{2}))?',text,re.I)
+    if not found: return None
+    day,month,year,hour,minute=found.groups()
+    return datetime(int(year),int(month),int(day),int(hour or 23),int(minute or 59),tzinfo=IST)
+
+def rrb():
+    """Centralised Employment Notices shared by all Railway Recruitment Boards.
+
+    The portal refuses a file link opened without first visiting it, so listings
+    link to the portal and say where the notice is.
+    """
+    home=RR+'bengaluru'
+    with requests.Session() as session:
+        session.headers['User-Agent']='YoungIndia/1.0 public recruitment index'
+        def read(url,**params):
+            body=bytearray()
+            with session.get(link(url,url),params=params,headers={'Referer':home},timeout=(8,30),
+                             allow_redirects=False,stream=True) as r:
+                r.raise_for_status()
+                for chunk in r.iter_content(65536):
+                    body.extend(chunk)
+                    if len(body)>12000000: raise ValueError('file too large')
+            if b'Request Rejected' in body[:600]: raise ValueError('Railway portal refused the request')
+            return bytes(body)
+        def text_of(url,**params):
+            return read(url,**params).decode('utf-8','replace')
+        cens=set(re.findall(r'getdata\?cennum=(\d\d/20\d\d)&',text_of(home)))
+        cens=[c for c in cens if int(c[-4:])>=NOW.year-1]
+        if not cens: raise ValueError('no Railway notices')
+        jobs=[];news=[];read_any=False
+        for cen in sorted(cens,key=lambda c:(c[-4:],c[:2]),reverse=True):
+            rows=rail_rows(text_of(RR+'getdata',cennum=cen,loc='bengaluru',category='Notification'))
+            if not rows: continue
+            read_any=True
+            for title,day,_ in rows:
+                if 0<=(NOW.date()-day).days<=90:
+                    headline='CEN '+cen+': '+title
+                    news.append(notice(3,headline,home+'#'+uid(headline)[:8],day.isoformat()))
+            full=[r for r in rows if r[2] and re.search(r'detailed.*(?:notification|notice|CEN)|official notification',r[0],re.I)
+                  and not re.search(r'corrigendum|frequently|\(?hindi',r[0],re.I)]
+            # Applications close within weeks of publication; older files are not read.
+            if not full or (NOW.date()-full[-1][1]).days>150: continue
+            _,day,url=full[-1]
+            pages=PdfReader(io.BytesIO(read(url))).pages[:6]
+            text=clean(' '.join(p.extract_text() for p in pages))
+            end=closing_date(text)
+            if not end: raise ValueError('no closing date in CEN '+cen)
+            if end<=NOW: continue
+            post=rail_post(' '.join(r[0] for r in rows)+' '+url) or rail_post(text[:1500])
+            j=job(3,'Railway '+(post or 'recruitment')+' · CEN '+cen,'CEN '+cen,end,home,home,
+                  'https://www.rrbapply.gov.in/',uid('rrb'+cen))
+            j['day']=day.isoformat()
+            j['extra']=f'On the official portal, open Recruitment (CENs), then {cen}, then Notification.|आधिकारिक पोर्टल पर Recruitment (CENs), फिर {cen}, फिर Notification खोलें।'
+            jobs.append(j)
+        if not read_any: raise ValueError('Railway notice layout changed')
+    return jobs,news
+
+boards=[upsc,ads,kerala,delhi,bihar,banking,rcf,rbi,ssc,rrb]
 
 def collect(last):
     jobs={};news={};health={}
