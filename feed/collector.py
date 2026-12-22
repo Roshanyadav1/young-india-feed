@@ -605,7 +605,7 @@ def iaf():
 
 # These sites do not answer GitHub's servers. A check from another machine
 # (scripts/refresh.sh) stays valid for two days.
-HOME_ONLY = {'ssc','rrb'}
+HOME_ONLY = {'ssc','rrb','drdo','rac','iaf'}
 
 def recent(value):
     return bool(value) and NOW-datetime.fromisoformat(value)<timedelta(hours=48)
@@ -634,7 +634,7 @@ def collect(last):
         print(source,len(posts),len(items),flush=True)
     if not any(health.values()) and not os.environ.get('YI_RUN'):
         raise RuntimeError('no job boards accessible, retaining previous feed')
-    return dict(version=1,generated=stamp,health=health,jobs=list(jobs.values()),
+    return dict(version=1,generated=stamp,checkedAt=stamp,health=health,jobs=list(jobs.values()),
                 updates=sorted(news.values(),key=lambda n:n['date'],reverse=True))
 
 def publish(data):

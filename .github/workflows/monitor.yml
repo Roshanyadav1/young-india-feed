@@ -1,0 +1,25 @@
+name: Check public feed freshness
+on:
+  schedule:
+    - cron: '43 3,9,15,21 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the time of the last successful public collection
+        run: |
+          curl -fsS --retry 3 --max-time 30 https://roshanyadav1.github.io/young-india-feed/index.json -o index.json
+          python3 - <<'PY'
+          import datetime as dt, json
+          data=json.load(open('index.json'))
+          now=dt.datetime.now(dt.timezone.utc)
+          def stale(value, hours):
+              return not value or not -300 <= (now-dt.datetime.fromisoformat(value)).total_seconds() <= hours*3600
+          if stale(data['generated'],12):raise SystemExit('Feed delayed over 12 hours')
+          for name in ('upsc','ssc','rrb','drdo','rbi','iaf','rac'):
+              if stale(data['health'].get(name),24):
+                  print('::warning::Check official source '+name)
+          PY
