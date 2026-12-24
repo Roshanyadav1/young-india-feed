@@ -9,9 +9,9 @@ import crawl
 LANG=dict(MH='mar',TN='tam',GJ='guj',WB='ben',AP='tel',TS='tel',KA='kan',KL='mal',OD='ori',PB='pan',JK='urd',AS='asm',BR='hin',JH='hin',CG='hin',MP='hin',UP='hin',DL='hin',UK='hin',HR='hin',RJ='hin',HP='hin',DN='guj')
 FIELDS={
  'eligibility':r'educational qualifications?|essential qualifications?|eligibility criteria|minimum qualifications?|qualification required|age limit|शैक्षिक योग्यता|शैक्षणिक (?:अर्हता|पात्रता|योग्यता)|वयोमर्यादा|आयु सीमा|शैक्षणिक पात्रता|शैक्षणिक अर्हता|न्यूनतम योग्यता|किमान शैक्षणिक|शैक्षणिक योग्यता|கல்வித் தகுதி|கல்வித்தகுதி|வயது வரம்பு|യോഗ്യത|വിദ്യാഭ്യാസ യോഗ്യത|ವಿದ್ಯಾರ್ಹತೆ|ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ|ଯୋଗ୍ୟତା|ਯੋਗਤਾ|શૈક્ષણિક લાયકાત|শিক্ষাগত যোগ্যতা|విద్యార్హత',
- 'syllabus':r'പാഠ്യപദ്ധതി|ಪಠ್ಯಕ್ರಮ|ପାଠ୍ୟକ୍ରମ|ਸਿਲੇਬਸ|\bsyllabus\b|topics (?:covered|for the exam)|पाठ्यक्रम|अभ्यासक्रम|सामान्य ज्ञान|பாடத்திட்டம்|અભ્યાસક્રમ|পাঠ্যসূচি|సిలబస్',
- 'deadline':r'അവസാന തീയതി|ಕೊನೆಯ ದಿನಾಂಕ|ଶେଷ ତାରିଖ|ਆਖਰੀ ਮਿਤੀ|last date (?:and time )?(?:of|for|to)|closing date|submit.{0,40}(?:by|before)|अंतिम (?:तिथि|दिनांक|मुदत|तारीख)|अर्ज (?:सादर|स्वीकार).{0,30}दिनांक|अंतिम तारीख|आवेदन.{0,22}अंतिम तिथि|अन्तिम तिथि|கடைசி நாள்|இறுதி நாள்|છેલ્લી તારીખ|শেষ তারিখ|చివరి తేదీ',
- 'application':r'അപേക്ഷാ ഫോറം|ಅರ್ಜಿ ಸಲ್ಲಿಸಲು|ଆବେଦନ ପତ୍ର|ਅਰਜ਼ੀ ਫਾਰਮ|apply online|online application|how to apply|application (?:form|portal)|ऑनलाइन आवेदन|अर्ज करण्याची|अर्जदाराने|अर्जदारांनी|विहित नमुन्यातील अर्ज|ऑनलाईन पद्धतीने|ऑनलाईन अर्ज|விண்ணப்பம்|અરજી|আবেদন|దరఖాస్తు'
+ 'syllabus':r'\bsyllabus\b|topics (?:covered|for the exam)|पाठ्यक्रम|अभ्यासक्रम|सामान्य ज्ञान|பாடத்திட்டம்|અભ્યાસક્રમ|পাঠ্যসূচি|సిలబస్',
+ 'deadline':r'last date (?:and time )?(?:of|for|to)|closing date|submit.{0,40}(?:by|before)|अंतिम (?:तिथि|दिनांक|मुदत|तारीख)|अर्ज (?:सादर|स्वीकार).{0,30}दिनांक|अंतिम तारीख|आवेदन.{0,22}अंतिम तिथि|अन्तिम तिथि|கடைசி நாள்|இறுதி நாள்|છેલ્લી તારીખ|শেষ তারিখ|చివరి తేదీ',
+ 'application':r'apply online|online application|how to apply|application (?:form|portal)|ऑनलाइन आवेदन|अर्ज करण्याची|अर्जदाराने|अर्जदारांनी|विहित नमुन्यातील अर्ज|ऑनलाईन पद्धतीने|ऑनलाईन अर्ज|விண்ணப்பம்|અરજી|আবেদন|దరఖాస్తు'
 }
 URL=re.compile(r"https://[a-z0-9.-]+/[^\s<>|]*",re.I)
 DATE=re.compile(r'(?<!\d)(\d{1,2})[. /-](\d{1,2})[. /-](20\d\d)(?!\d)')
@@ -91,7 +91,7 @@ def inspect_pdf(c,j):
     hits={};scans=0;failures=0
     # Include annexures at the end, where application instructions are common.
     n=len(doc.pages)
-    for index in sorted(set(range(min(n,10)))|set(range(max(0,n-3),n))):
+    for index in sorted(set(range(min(n,8)))|set(range(max(0,n-2),n))):
         if index>=5000:continue
         page=doc.pages[index]
         try:text=page.extract_text() or ''

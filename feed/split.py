@@ -45,7 +45,7 @@ def split(data):
             files[name] = body
             listed.append(name)
     index = {k: v for k, v in data.items() if k not in ('version', 'jobs', 'updates')}
-    index.update(version=2, seen=seen, parts=listed, jobCount=len(data["jobs"]), updateCount=len(data["updates"]))
+    index.update(version=2, seen=seen, parts=listed)
     return index, files
 
 def fallback(data):
@@ -72,7 +72,7 @@ def merge(site):
     """Rebuild the full snapshot from a published site."""
     site = Path(site)
     index = json.loads((site / 'index.json').read_bytes())
-    data = {k: v for k, v in index.items() if k not in ('version', 'seen', 'parts','jobCount','updateCount')}
+    data = {k: v for k, v in index.items() if k not in ('version', 'seen', 'parts')}
     data.update(version=1, jobs=[], updates=[])
     for name in index['parts']:
         part = json.loads((site / name).read_bytes())

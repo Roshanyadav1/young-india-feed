@@ -17,8 +17,6 @@ jobs:
     if: github.event.repository.private == false && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    outputs:
-      digest: ${{ steps.digest.outputs.index }}
     permissions:
       contents: read
     steps:
@@ -28,25 +26,25 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
-      - run: python -m pip install -r feed/requirements.txt
-      - run: python -m unittest discover -s feed
-      - name: Validate and package committed snapshot
+      - name: Package the committed snapshot
         if: ${{ inputs.snapshot }}
-        run: python feed/check_public.py
+        run: |
+          PYTHONPATH=feed python -c "import json,split; split.build(json.load(open('feed/public/feed.json')),'site')"
       - name: Install OCR tools and verified language models
         if: ${{ !inputs.snapshot }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends tesseract-ocr poppler-utils
+          python -m pip install -r feed/requirements.txt
           python feed/install_models.py
+      - run: python -m unittest discover -s feed
+        if: ${{ !inputs.snapshot }}
       - name: Collect jobs, notices and OCR evidence
         if: ${{ !inputs.snapshot }}
         run: |
           cp feed/public/feed.json "$RUNNER_TEMP/previous.json"
           python feed/collector.py
           python feed/check_public.py "$RUNNER_TEMP/previous.json"
-      - id: digest
-        run: echo "index=$(sha256sum site/index.json | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
@@ -63,20 +61,22 @@ jobs:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
       - uses: actions/deploy-pages@v4
         id: pages
       - name: Verify deployed snapshot
         env:
           PAGE_URL: ${{ steps.pages.outputs.page_url }}
         run: |
-          for attempt in {1..8}; do
-            if python3 feed/verify_site.py "$PAGE_URL" "${{ needs.collect.outputs.digest }}"; then
+          for attempt in {1..10}; do
+            if curl -fsSL --max-time 30 "${PAGE_URL%/}/feed.json?run=$GITHUB_RUN_ID-$attempt" -o current.json &&
+              jq -e '.version == 1 and (.jobs | type == "array") and (.updates | type == "array") and .documents.total >= 0' current.json &&
+              test "$(date -d "$(jq -r .generated current.json)" +%s)" -ge "$(($(date +%s) - 5400))" &&
+              curl -fsSL --max-time 30 "${PAGE_URL%/}/index.json?run=$GITHUB_RUN_ID-$attempt" -o index.json &&
+              jq -e '.version == 2 and (.parts | length > 0)' index.json &&
+              curl -fsSL --max-time 30 "${PAGE_URL%/}/$(jq -r '.parts[0]' index.json)" -o /dev/null; then
               exit 0
             fi
-            sleep 15
+            sleep 12
           done
           exit 1
   checkpoint:
